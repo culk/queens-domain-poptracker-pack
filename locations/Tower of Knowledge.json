@@ -1,0 +1,809 @@
+[
+    {
+        "name": "ToK",
+        "chest_unopened_img": "/images/items/chest_close.png",
+        "chest_opened_img": "/images/items/chest_open.png",
+        "children": [
+            {
+                "name": "Outside Tower of Knowledge",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump",
+                    "[alt_logic], $iron_fist_uses:1"
+                ],
+                "sections": [
+                    {
+                        "name": "Gargoyle Statue"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "ToK Floor 1-2",
+                        "x": 1179,
+                        "y": 896
+                    }
+                ]
+            },
+            {
+                "name": "Ledge Northeast Side of Tower",
+                "access_rules": [
+                    "@ToK/Floor 5, ^$dash_length|2",
+                    "@ToK/Floor 5, ^$pandora_jump",
+                    "@ToK/Floor 5, [alt_logic], $iron_fist_uses:1",
+                    "[alt_logic], $uppercut_uses:1, wind_dash:1",
+                    "$uppercut_uses:1, $iron_fist_dash_length|2"
+                ],
+                "sections": [
+                    {
+                        "name": "Egg Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "ToK Floor 1-2",
+                        "x": 1216,
+                        "y": 531
+                    }
+                ]
+            },
+            {
+                "name": "Floor 1",
+                "access_rules": [
+                    "@IoN/Central Blue Flame Beacon, @IoN/Cemetery Blue Flame Beacon, @OT/Wing Altar, ^$has_azure_flame",
+                    "@DM/Entrance Hall, ^$dash_length|3",
+                    "@DM/Entrance Hall, $pandora_jump, ^$dash_length|2",
+                    "@DM/Entrance Hall, ^$iron_fist_dash_length|3",
+                    "@DM/Entrance Hall, ^$iron_fist_dash_length|2, $uppercut_uses:1",
+                    "aaa_underworld_excavated"
+                ],
+                "children": [
+                    {
+                        "name": "Sipeha Secret Room",
+                        "access_rules": [
+                            "mask, lens_sipeha, ^$has_azure_flame_ranged",
+                            "mask, lens_sipeha, ^$has_azure_flame, mushroom"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 1-2",
+                                "x": 1039,
+                                "y": 897
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Skeleton Bookshelves",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 1-2",
+                                "x": 803,
+                                "y": 984
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Behind Right Foyer Stairs",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 1-2",
+                                "x": 818,
+                                "y": 428
+                            }
+                        ]
+                    },
+                    {
+                        "name": "After Trapdoor to Basement",
+                        "sections": [
+                            {
+                                "name": "On Table"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 1-2",
+                                "x": 748,
+                                "y": 1046
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Balcony Behind Bookshelf",
+                        "access_rules": [
+                            "@ToK/Floor 5",
+                            "$book_count:1"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 1-2",
+                                "x": 684,
+                                "y": 174
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southern Locked Room Above Foyer",
+                        "access_rules": [
+                            "@ToK/Floor 1/Balcony Behind Bookshelf, wind_dash:2",
+                            "@ToK/Floor 1/Balcony Behind Bookshelf, ^$dash_length|3",
+                            "@ToK/Floor 1/Balcony Behind Bookshelf, $pandora_jump, $uppercut_uses:1"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 1-2",
+                                "x": 735,
+                                "y": 926
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Basement",
+                "access_rules": [
+                    "@ToK/Floor 1",
+                    "aaa_underworld_excavated"
+                ],
+                "children": [
+                    {
+                        "name": "Corner with Two Gargoyle Arbelists",
+                        "sections": [
+                            {
+                                "name": "Up Rock Bridge near Ceiling"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Basement",
+                                "x": 868,
+                                "y": 906
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Near Elevator",
+                        "sections": [
+                            {
+                                "name": "Chest (Accessory)"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Basement",
+                                "x": 1243,
+                                "y": 652
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Blood Key Vault",
+                        "access_rules": [
+                            "aaa_underworld_excavated, ^$has_acid_dagger, key_treasure_red"
+                        ],
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Basement",
+                                "x": 658,
+                                "y": 315
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Floor 3",
+                "access_rules": ["@ToK/Floor 1"],
+                "children": [
+                    {
+                        "name": "Model City Room",
+                        "access_rules": ["@ToK/Basement"],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 3",
+                                "x": 1012,
+                                "y": 807
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Jump Past Book Carts",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 3",
+                                "x": 913,
+                                "y": 1061
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Top of Bookshelf",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 3",
+                                "x": 645,
+                                "y": 567
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Inha's Secret Study",
+                        "access_rules": [
+                            "mask, lens_jigeki, ^$dash_length|3",
+                            "mask, lens_jigeki, [alt_logic], $uppercut_uses:1, wind_dash:2",
+                            "mask, lens_jigeki, ^$pandora_jump, $uppercut_uses:2",
+                            "mask, lens_jigeki, ^$iron_fist_dash_length|3",
+                            "mask, lens_jigeki, ^$iron_fist_dash_length|2, $uppercut_uses:1"
+                        ],
+                        "sections": [
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 3",
+                                "x": 475,
+                                "y": 671
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Inha's Locked Room",
+                        "access_rules": [
+                            "@ToK/Floor 3/Inha's Secret Study",
+                            "aaa_underworld_excavated, mushroom"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Archivist Inha Drop"
+                            },
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 3",
+                                "x": 424,
+                                "y": 468
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Behind Flesh Under Stairs",
+                        "access_rules": ["@ToK/Floor 5, ^$has_acid_dagger"],
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 3",
+                                "x": 1123,
+                                "y": 576
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Floor 5",
+                "access_rules": [
+                    "@ToK/Floor 3, ^$has_azure_flame",
+                    "@ToK/Floor 3, ^$dash_length|4",
+                    "@ToK/Floor 3, ^$iron_fist_dash_length|4",
+                    "@ToK/Floor 3, [hard_logic], ^$iron_fist_dash_length|2, $uppercut_uses:2"
+                ],
+                "children": [
+                    {
+                        "name": "Broken Overlook",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 4",
+                                "x": 663,
+                                "y": 341
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Secret Room Through Open Window",
+                        "access_rules": [
+                            "^$dash_length|2",
+                            "[alt_logic], ^$dash_length|1"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 5",
+                                "x": 1238,
+                                "y": 680
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Tiny Ledge Above Broken Overlook",
+                        "access_rules": [
+                            "@ToK/Wing Altar, mask, charm_skull",
+                            "mushroom, mask, charm_skull"
+                        ],
+                        "sections": [
+                            {
+                                "name": "On Ledge"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 5",
+                                "x": 445,
+                                "y": 304
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Floor 6",
+                "access_rules": ["@ToK/Floor 5"],
+                "children": [
+                    {
+                        "name": "Ritual Circle",
+                        "sections": [
+                            {
+                                "name": "Iron Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 6",
+                                "x": 803,
+                                "y": 789
+                            }
+                        ]
+                    },
+                    {
+                        "name": "West of Ritual Circle",
+                        "sections": [
+                            {
+                                "name": "In Open Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 6",
+                                "x": 666,
+                                "y": 762
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Wing Altar",
+                "access_rules": ["@ToK/Floor 5"],
+                "children": [
+                    {
+                        "name": "North Balcony",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "Docile Gargoyle Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 7",
+                                "x": 569,
+                                "y": 172
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Western Balcony",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 7",
+                                "x": 100,
+                                "y": 508
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Bookshelf",
+                        "sections": [
+                            {
+                                "name": "On Bottom Shelf"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 7",
+                                "x": 487,
+                                "y": 582
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Behind Flesh Wall",
+                        "access_rules": ["^$has_acid_dagger"],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 7",
+                                "x": 1201,
+                                "y": 657
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Wourha's Study",
+                        "sections": [
+                            {
+                                "name": "On Small Table"
+                            },
+                            {
+                                "name": "Bestiary Entry Rewards",
+                                "item_count": 4
+                            },
+                            {
+                                "name": "Wourha's Memento",
+                                "access_rules": ["mirror"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 7",
+                                "x": 695,
+                                "y": 311
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Library",
+                "access_rules": ["@ToK/Floor 5"],
+                "children": [
+                    {
+                        "name": "Budaen",
+                        "sections": [
+                            {
+                                "name": "Talk to Budaen"
+                            },
+                            {
+                                "name": "After Defeating The Necronomicon",
+                                "access_rules": ["@ToK/Floor 9"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 5",
+                                "x": 922,
+                                "y": 821
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Rare Artifact Storage",
+                        "access_rules": ["^$has_library_books"],
+                        "sections": [
+                            {
+                                "name": "On Book Cart"
+                            },
+                            {
+                                "name": "On Statue"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 5",
+                                "x": 811,
+                                "y": 837
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Mausoleum Bridge",
+                "access_rules": [
+                    "@ToK/Library, ^$has_acid_dagger",
+                    "@DM/Entrance Hall, ^$dash_length|3",
+                    "@DM/Entrance Hall, $pandora_jump, ^$dash_length|2",
+                    "@DM/Entrance Hall, ^$iron_fist_dash_length|3",
+                    "@DM/Entrance Hall, ^$iron_fist_dash_length|2, $uppercut_uses:1"
+                ],
+                "children": [
+                    {
+                        "name": "Mausoleum Bridge Roof",
+                        "access_rules": [
+                            "@IoN/Mausoleum Roof, ^$dash_length|7",
+                            "@IoN/Mausoleum Roof, ^$pandora_jump, ^$dash_length|5",
+                            "@IoN/Mausoleum Roof, [alt_logic], $iron_fist_uses:1, $uppercut_uses:1, wind_dash:4",
+                            "@ToK/Floor 8, ^$dash_length|6",
+                            "@ToK/Floor 8, ^$pandora_jump, wind_dash:2",
+                            "@ToK/Floor 8, ^$pandora_jump, $uppercut_uses:1, wind_dash:1",
+                            "@ToK/Floor 8, [alt_logic], $iron_fist_uses:3, wind_dash:2",
+                            "@ToK/Floor 8, [alt_logic], $iron_fist_uses:2, ^$dash_length|4",
+                            "@ToK/Floor 8, [alt_logic], $iron_fist_uses:1, ^$dash_length|5",
+                            "@ToK/Roof, ^$dash_length",
+                            "@ToK/Roof, ^$pandora_jump",
+                            "@ToK/Roof, [alt_logic], $iron_fist_uses:1"
+                        ],
+                        "sections": [
+                            {
+                                "name": "East Corner of Roof"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 5",
+                                "x": 1113,
+                                "y": 908
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Floor 8",
+                "access_rules": ["@ToK/Floor 5"],
+                "children": [
+                    {
+                        "name": "Shrine Side",
+                        "access_rules": [
+                            "[key_archives]",
+                            "[alt_logic], ^$dash_length|4",
+                            "[alt_logic], wind_dash:3",
+                            "$pandora_jump, $uppercut_uses:2, wind_dash:1",
+                            "^$iron_fist_dash_length|2, wind_dash:2"
+                        ],
+                        "children": [
+                            {
+                                "name": "Storm Gem Shrine",
+                                "sections": [
+                                    {
+                                        "name": "On Pedestal"
+                                    }
+                                ],
+                                "map_locations": [
+                                    {
+                                        "map": "ToK Floor 8",
+                                        "x": 1018,
+                                        "y": 369
+                                    }
+                                ]
+
+                            },
+                            {
+                                "name": "Behind Flesh Wall",
+                                "access_rules": ["key_archives, ^$has_acid_dagger"],
+                                "sections": [
+                                    {
+                                        "name": "Egg Pedestal"
+                                    },
+                                    {
+                                        "name": "Orange Seal Room",
+                                        "access_rules": ["seal_orange"]
+                                    }
+                                ],
+                                "map_locations": [
+                                    {
+                                        "map": "ToK Floor 8",
+                                        "x": 661,
+                                        "y": 477
+                                    }
+                                ]
+
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Floor 9",
+                "access_rules": [
+                    "@ToK/Floor 5, key_archives",
+                    "@ToK/Floor 8, [alt_logic], mushroom"
+                ],
+                "children": [
+                    {
+                        "name": "East Locked Room",
+                        "access_rules": ["$book_count:1"],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 9-10",
+                                "x": 1135,
+                                "y": 759
+                            }
+                        ]
+                    },
+                    {
+                        "name": "West Locked Room (Under Stairs)",
+                        "access_rules": ["$book_count:2, key_archives, ^$has_acid_dagger"],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 9-10",
+                                "x": 583,
+                                "y": 764
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Under Flesh Ramp to Boss Arena",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 9-10",
+                                "x": 985,
+                                "y": 390
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Boss Arena",
+                        "sections": [
+                            {
+                                "name": "The Necronomicon Drops",
+                                "item_count": 2
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Floor 9-10",
+                                "x": 866,
+                                "y": 666
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Roof",
+                "access_rules": [
+                    "@ToK/Floor 9, key_archives, ^$has_acid_dagger, ^$dash_length|2",
+                    "@ToK/Floor 9, key_archives, ^$has_acid_dagger, ^$pandora_jump, ^$dash_length|1",
+                    "@ToK/Floor 9, key_archives, ^$has_acid_dagger, ^$iron_fist_dash_length|2",
+                    "@ToK/Floor 8, [alt_logic], mushroom"
+                ],
+                "children": [
+                    {
+                        "name": "Behind Cemetery Tower",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Roof",
+                                "x": 1076,
+                                "y": 383
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Top Floor of Cemetery Tower",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Roof",
+                                "x": 1145,
+                                "y": 524
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Under Stairs",
+                        "sections": [
+                            {
+                                "name": "On Rock Behind Tree"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Roof",
+                                "x": 1224,
+                                "y": 666
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Bell Tower",
+                        "sections": [
+                            {
+                                "name": "Next to Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "ToK Roof",
+                                "x": 858,
+                                "y": 683
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

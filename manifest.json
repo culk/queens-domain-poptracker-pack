@@ -1,0 +1,17 @@
+{
+    "name": "Queen's Domain AP Tracker",
+    "game_name": "Queen's Domain",
+    "package_version": "0.0.1",
+    "package_uid": "queens_domain_ap",
+    "author": "culk",
+    "variants": {
+        "default": {
+            "display_name": "Map Tracker",
+            "flags": [
+                "ap"
+            ]
+        }
+    },
+    "versions_url": "https://raw.githubusercontent.com/culk/queens-domain-poptracker-pack/versions/versions.json",
+    "min_poptracker_version": "0.31.0"
+}

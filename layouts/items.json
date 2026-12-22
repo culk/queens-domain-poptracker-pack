@@ -1,0 +1,134 @@
+{
+    "item_tracker_horizontal": {
+        "type": "dock",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "group",
+				"dock": "left",
+                "header": "Equipment",
+                "content": {
+					"type": "layout",
+					"key": "equipment_horizontal"
+				}
+			},
+            {
+                "type": "group",
+				"dock": "left",
+                "header": "Collectibles",
+                "content": {
+					"type": "layout",
+					"key": "collectibles_horizontal"
+				}
+			},
+            {
+                "type": "group",
+				"dock": "left",
+                "header": "Keys",
+                "content": {
+					"type": "layout",
+					"key": "keys_horizontal"
+				}
+			},
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Books",
+                "content": {
+					"type": "layout",
+					"key": "books_horizontal"
+				}
+			}
+        ]
+    },
+    "item_tracker_vertical": {
+        "type": "dock",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Equipment",
+                "content": {
+					"type": "layout",
+					"key": "equipment_horizontal"
+				}
+			},
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Collectibles",
+                "content": {
+					"type": "layout",
+					"key": "collectibles_horizontal"
+				}
+			},
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Keys",
+                "content": {
+					"type": "layout",
+					"key": "keys_horizontal"
+				}
+			},
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Books",
+                "content": {
+					"type": "layout",
+					"key": "books_horizontal"
+				}
+			}
+        ]
+    },
+	"equipment_horizontal": {
+		"type": "itemgrid",
+		"item_height": 40,
+		"item_width": 40,
+		"item_margin": "0,0",
+		"h_alignment": "left",
+		"rows": [
+			["wind_dash", "mushroom", "knife_belt", "weapon_torch", "mirror"],
+			["weapon_cestus", "weapon_bdc", "weapon_pandora", "weapon_iron_fist", "energy_cell", "energy_cell_small"],
+			["mask", "lens_wodaso", "lens_puwema", "lens_sipeha", "lens_jigeki"],
+			["charm_food", "charm_egg", "charm_data", "charm_skull", "charm_chest", "charm_lizard"]
+		]
+	},
+	"collectibles_horizontal": {
+		"type": "itemgrid",
+		"item_height": 40,
+		"item_width": 40,
+		"item_margin": "0,0",
+		"h_alignment": "left",
+		"rows": [
+			["meal_ticket", "egg", "data", "skull", "raider_necklace", "memento"],
+			["royal_guard_jewelry", "tiara"]
+		]
+	},
+	"keys_horizontal": {
+		"type": "itemgrid",
+		"item_height": 40,
+		"item_width": 40,
+		"item_margin": "0,0",
+		"h_alignment": "left",
+		"rows": [
+			["key_shrine", "key_trident", "key_light_triangle", "key_archives"],
+			["key_knights", "key_merchant_chest", "key_raiders"],
+			["seal_orange", "seal_blue", "seal_green"]
+		]
+	},
+	"books_horizontal": {
+		"type": "itemgrid",
+		"item_height": 40,
+		"item_width": 40,
+		"item_margin": "0,0",
+		"h_alignment": "left",
+		"rows": [
+			["book_great_work", "book_dragons", "book_dams_and_weirs", "book_fairy_tales", "book_old_ones", "book_koko"],
+			["book_puwema", "book_wodaso", "book_jigeki", "book_sipeha"],
+			["book_ratty_bug", "book_epha", "book_bone_machines", "book_serve_humans"]
+		]
+	}
+}

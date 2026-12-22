@@ -1,0 +1,871 @@
+[
+    {
+        "name": "OT",
+        "chest_unopened_img": "/images/items/chest_close.png",
+        "chest_opened_img": "/images/items/chest_open.png",
+        "access_rules": [
+            "^$dash_length|2",
+            "^$pandora_jump, ^$dash_length|1",
+            "^$iron_fist_dash_length|2"
+        ],
+        "children": [
+            {
+                "name": "Aganmi's Camp",
+                "sections": [
+                    {
+                        "name": "Give All Raider Necklaces",
+                        "item_count": 2,
+                        "access_rules": ["raider_necklace:4"]
+                    },
+                    {
+                        "name": "Aganmi's Memento",
+                        "access_rules": ["raider_necklace:4, mirror"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 1104,
+                        "y": 681
+                    }
+                ]
+            },
+            {
+                "name": "Across Broken Pillar",
+                "sections": [
+                    {
+                        "name": "On Platform in Corner"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 690,
+                        "y": 653
+                    }
+                ]
+            },
+            {
+                "name": "Between Ruin Wall and Ledge",
+                "sections": [
+                    {
+                        "name": "On Rubble"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 997,
+                        "y": 801
+                    }
+                ]
+            },
+            {
+                "name": "Between Ruin Wall and Tower",
+                "sections": [
+                    {
+                        "name": "On Low Wall"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 852,
+                        "y": 775
+                    }
+                ]
+            },
+            {
+                "name": "Large Platform",
+                "sections": [
+                    {
+                        "name": "Trident Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 730,
+                        "y": 722
+                    }
+                ]
+            },
+            {
+                "name": "Sinking Tower",
+                "sections": [
+                    {
+                        "name": "Northern End"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 826,
+                        "y": 597
+                    }
+                ]
+            },
+            {
+                "name": "On Ruin Wall",
+                "sections": [
+                    {
+                        "name": "Star Lizard Drop"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 817,
+                        "y": 741
+                    }
+                ]
+            },
+            {
+                "name": "Secret Door Northeast of Temple Entrance",
+                "sections": [
+                    {
+                        "name": "Meal Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 669,
+                        "y": 734
+                    }
+                ]
+            },
+            {
+                "name": "Top of Southeastern Tower",
+                "access_rules": [
+                    "@OT/Wing Altar Cliffs, ^$dash_length|4",
+                    "@OT/Wing Altar Cliffs, ^$pandora_jump, ^$dash_length|2",
+                    "@OT/Wing Altar Cliffs, ^$iron_fist_dash_length|3",
+                    "@OT/Wing Altar Cliffs, ^$iron_fist_dash_length|2, $uppercut_uses:2"
+                ],
+                "sections": [
+                    {
+                        "name": "Egg Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Surface",
+                        "x": 891,
+                        "y": 766
+                    }
+                ]
+            },
+            {
+                "name": "Southern Hidden Cave",
+                "access_rules": [
+                    "^$dash_length|3",
+                    "^$pandora_jump, ^$dash_length|2",
+                    "^$iron_fist_dash_length|3",
+                    "^$iron_fist_dash_length|2, $uppercut_uses:1"
+                ],
+                "children": [
+                    {
+                        "name": "Southern Hidden Cave Entrance",
+                        "sections": [
+                            {
+                                "name": "On Fallen Raider"
+                            },
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 693,
+                                "y": 947
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Raider Shipwreck",
+                        "sections": [
+                            {
+                                "name": "Lower Chest",
+                                "access_rules": ["key_raiders"]
+                            },
+                            {
+                                "name": "Upper Chest",
+                                "access_rules": ["key_raiders"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 527,
+                                "y": 1117
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Ceremonial Cliffs",
+                "access_rules": ["@OT/Top of Southeastern Tower"],
+                "children": [
+                    {
+                        "name": "Southwestern High Ledge",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 520,
+                                "y": 882
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southern Tiara Pedestal",
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 527,
+                                "y": 919
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Western Tiara Pedestal",
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 505,
+                                "y": 761
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Northern Tiara Pedestal",
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 545,
+                                "y": 556
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Above Temple Entrance",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 587,
+                                "y": 784
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Cave Entrance",
+                "access_rules": [
+                    "key_light_triangle:4",
+                    "@OT/Southern Hidden Cave"
+                ],
+                "children": [
+                    {
+                        "name": "Cave Entrance",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 486,
+                                "y": 828
+                            }
+                        ]
+                    },
+                    {
+                        "name": "First Flooded Room",
+                        "sections": [
+                            {
+                                "name": "Trident Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 567,
+                                "y": 819
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Three Trident Locked Room",
+                        "access_rules": ["key_trident:3"],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 687,
+                                "y": 775
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Sacred Cistern",
+                "access_rules": ["@OT/Cave Entrance, key_trident"],
+                "children": [
+                    {
+                        "name": "Skeleton Arbelist Ledge",
+                        "sections": [
+                            {
+                                "name": "On Rubble"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 456,
+                                "y": 568
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Secret Ledge Northeast of Wind Shrine",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 511,
+                                "y": 314
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Wind Shrine",
+                        "sections": [
+                            {
+                                "name": "Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 296,
+                                "y": 428
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Stone Ledge East of Wind Shrine",
+                        "access_rules": ["@OT/Prison Corridor"],
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 602,
+                                "y": 501
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Yubior Cave",
+                        "access_rules": [
+                            "wind_dash:7",
+                            "^$dash_length|8",
+                            "^$pandora_jump, ^$dash_length|4",
+                            "^$iron_fist_dash_length|7",
+                            "[alt_logic], $iron_fist_uses:3, wind_dash:3"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "On Coffin by Statue (Treasure)"
+                            },
+                            {
+                                "name": "On Rock by Explorer's Note IV"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 145,
+                                "y": 269
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Prison Corridor",
+                "access_rules": [
+                    "@OT/Sacred Cistern, ^$dash_length|3",
+                    "@OT/Sacred Cistern, ^$pandora_jump, ^$dash_length|2",
+                    "@OT/Sacred Cistern, [alt_logic], $iron_fist_uses:1, ^$dash_length|2"
+                ],
+                "children": [
+                    {
+                        "name": "Orange Seal Room",
+                        "access_rules": ["seal_orange"],
+                        "sections": [
+                            {
+                                "name": "Data Module"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 598,
+                                "y": 569
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Trident Locked Room in Chasm",
+                        "access_rules": ["key_trident"],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 680,
+                                "y": 675
+                            }
+                        ]
+                    },
+                    {
+                        "name": "First Room After Chasm",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 746,
+                                "y": 495
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Northwest Prison Cell",
+                        "access_rules": ["@OT/Lift Room, key_trident:2"],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 779,
+                                "y": 203
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Prison Central Tower",
+                        "access_rules": ["@OT/Lift Room"],
+                        "sections": [
+                            {
+                                "name": "On Fallen Raider"
+                            },
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 849,
+                                "y": 284
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Crawler Cave Hanging Skeleton Tunnel",
+                        "sections": [
+                            {
+                                "name": "On Coffin (Skull)"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 698,
+                                "y": 417
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Crawler Cave Statue",
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 701,
+                                "y": 346
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Crawler Cave Locked Room",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 656,
+                                "y": 276
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Royal Guard",
+                "access_rules": ["@OT/Prison Corridor"],
+                "children": [
+                    {
+                        "name": "West of Stairs",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 915,
+                                "y": 568
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Under Stairs",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 960,
+                                "y": 550
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Statue Cave",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 1045,
+                                "y": 608
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Yepo of the Royal Orbewa Guard",
+                        "sections": [
+                            {
+                                "name": "Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 961,
+                                "y": 680
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Erda of the Royal Orbewa Guard",
+                        "sections": [
+                            {
+                                "name": "Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 1132,
+                                "y": 594
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Wami of the Royal Orbewa Guard",
+                        "sections": [
+                            {
+                                "name": "Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 1106,
+                                "y": 526
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Below Wami's Area",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 1221,
+                                "y": 629
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southern High Ledge",
+                        "access_rules": [
+                            "^$dash_length|5",
+                            "[alt_logic], $uppercut_uses:1",
+                            "[alt_logic], $iron_fist_uses:2, wind_dash:2"
+                        ],
+                        "sections": [
+                            {
+                                "name": "On Ground (Skull)"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 1062,
+                                "y": 847
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Dagoom's Arena",
+                        "access_rules": ["royal_guard_jewelry:3"],
+                        "sections": [
+                            {
+                                "name": "Dagoom the Sea King Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Underground",
+                                "x": 1116,
+                                "y": 349
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Lift Room",
+                "access_rules": [
+                    "@OT/Royal Guard/Dagoom's Arena",
+                    "@OT/Wing Altar Cliffs"
+                ],
+                "sections": [
+                    {
+                        "name": "Puwema Secret Door (Meal Pedestal)",
+                        "access_rules": ["mask, lens_puwema"]
+                    },
+                    {
+                        "name": "Under Elevator"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "OT Underground",
+                        "x": 990,
+                        "y": 225
+                    }
+                ]
+            },
+            {
+                "name": "Wing Altar",
+                "access_rules": ["@OT/Lift Room"],
+                "children": [
+                    {
+                        "name": "Secret Room Southeast Side of Stairs",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 1109,
+                                "y": 504
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Erma's Chambers",
+                        "sections": [
+                            {
+                                "name": "1 Egg Reward",
+                                "access_rules": ["egg:1"]
+                            },
+                            {
+                                "name": "5 Egg Reward",
+                                "access_rules": ["egg:5"]
+                            },
+                            {
+                                "name": "12 Egg Reward",
+                                "access_rules": ["egg:12"]
+                            },
+                            {
+                                "name": "34 Egg Reward",
+                                "access_rules": ["egg:34"]
+                            },
+                            {
+                                "name": "50 Egg Reward",
+                                "access_rules": ["egg:50"]
+                            },
+                            {
+                                "name": "Erma's Memento",
+                                "access_rules": ["egg:50, mirror"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 886,
+                                "y": 247
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Wing Altar Cliffs",
+                "access_rules": [
+                    "@OT/Wing Altar, [alt_logic], $uppercut_uses:1",
+                    "^$dash_length|4",
+                    "weapon_pandora, ^$dash_length|2",
+                    "^$iron_fist_dash_length|4",
+                    "[alt_logic], $iron_fist_uses:1, ^$dash_length|3"
+                ],
+                "children": [
+                    {
+                        "name": "Spire Northwest of Blue Flame Beacon",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 985,
+                                "y": 276
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Cemetery South of Blue Flame Beacon",
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 1161,
+                                "y": 596
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Lower Ledge East of Blue Flame Beacon",
+                        "sections": [
+                            {
+                                "name": "On Ground"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "OT Surface",
+                                "x": 1257,
+                                "y": 460
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

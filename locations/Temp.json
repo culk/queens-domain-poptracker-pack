@@ -1,0 +1,46 @@
+[
+    {
+        "name": "XXX",
+        "chest_unopened_img": "/images/items/chest_close.png",
+        "chest_opened_img": "/images/items/chest_open.png",
+        "children": [
+            {
+                "name": "ZZZ",
+                "access_rules": ["aaa"],
+                "children": [
+                    {
+                        "name": "XXX",
+                        "sections": [
+                            {
+                                "name": "YYY"
+                            },
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 999,
+                                "y": 999
+                            }
+                        ]
+                    },
+                ]
+            },
+            {
+                "name": "XXX",
+                "access_rules": ["aaa"],
+                "sections": [
+                    {
+                        "name": "YYY"
+                    },
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 999,
+                        "y": 999
+                    }
+                ]
+            },
+        ]
+    }
+]

@@ -1,0 +1,629 @@
+[
+    {
+        "name": "Acid Vial",
+        "type": "toggle",
+        "img": "images/items/acid_vial.png",
+        "initial_active_state": false,
+        "codes": "acid_vial"
+    },
+    {
+        "name": "Book: Bone Machines",
+        "type": "toggle",
+        "img": "images/items/book_bone_machines.png",
+        "initial_active_state": false,
+        "codes": "book_bone_machines"
+    },
+    {
+        "name": "Book: Dams and Weirs",
+        "type": "toggle",
+        "img": "images/items/book_dams_and_weirs.png",
+        "initial_active_state": false,
+        "codes": "book_dams_and_weirs"
+    },
+    {
+        "name": "Book: The History of Dragons",
+        "type": "toggle",
+        "img": "images/items/book_dragons.png",
+        "initial_active_state": false,
+        "codes": "book_dragons"
+    },
+    {
+        "name": "Book: The End of Epha",
+        "type": "toggle",
+        "img": "images/items/book_epha.png",
+        "initial_active_state": false,
+        "codes": "book_epha"
+    },
+    {
+        "name": "Book: Upim's Fairy Tales",
+        "type": "toggle",
+        "img": "images/items/book_fairy_tales.png",
+        "initial_active_state": false,
+        "codes": "book_fairy_tales"
+    },
+    {
+        "name": "Book: The Great Work IV - Rubedo",
+        "type": "toggle",
+        "img": "images/items/book_great_work.png",
+        "initial_active_state": false,
+        "codes": "book_great_work"
+    },
+    {
+        "name": "Book: The Rotting God",
+        "type": "toggle",
+        "img": "images/items/book_jigeki.png",
+        "initial_active_state": false,
+        "codes": "book_jigeki"
+    },
+    {
+        "name": "Book: Koko's Sapphic Adventure",
+        "type": "toggle",
+        "img": "images/items/book_koko.png",
+        "initial_active_state": false,
+        "codes": "book_koko"
+    },
+    {
+        "name": "Book: The Old Ones Beyond",
+        "type": "toggle",
+        "img": "images/items/book_old_ones.png",
+        "initial_active_state": false,
+        "codes": "book_old_ones"
+    },
+    {
+        "name": "Book: The Green Goddess",
+        "type": "toggle",
+        "img": "images/items/book_puwema.png",
+        "initial_active_state": false,
+        "codes": "book_puwema"
+    },
+    {
+        "name": "Book: Ratty Bug Compendium",
+        "type": "toggle",
+        "img": "images/items/book_ratty_bug.png",
+        "initial_active_state": false,
+        "codes": "book_ratty_bug"
+    },
+    {
+        "name": "Book: How to Serve Humans",
+        "type": "toggle",
+        "img": "images/items/book_serve_humans.png",
+        "initial_active_state": false,
+        "codes": "book_serve_humans"
+    },
+    {
+        "name": "Book: Monarch of the Void",
+        "type": "toggle",
+        "img": "images/items/book_sipeha.png",
+        "initial_active_state": false,
+        "codes": "book_sipeha"
+    },
+    {
+        "name": "Book: Wodaso's Embrace",
+        "type": "toggle",
+        "img": "images/items/book_wodaso.png",
+        "initial_active_state": false,
+        "codes": "book_wodaso"
+    },
+    {
+        "name": "Treasure Charm",
+        "type": "toggle",
+        "img": "images/items/charm_chest.png",
+        "initial_active_state": false,
+        "codes": "charm_chest"
+    },
+    {
+        "name": "Data Charm",
+        "type": "toggle",
+        "img": "images/items/charm_data.png",
+        "initial_active_state": false,
+        "codes": "charm_data"
+    },
+    {
+        "name": "Egg Charm",
+        "type": "toggle",
+        "img": "images/items/charm_egg.png",
+        "initial_active_state": false,
+        "codes": "charm_egg"
+    },
+    {
+        "name": "Meal Charm",
+        "type": "toggle",
+        "img": "images/items/charm_food.png",
+        "initial_active_state": false,
+        "codes": "charm_food"
+    },
+    {
+        "name": "Star Charm",
+        "type": "toggle",
+        "img": "images/items/charm_lizard.png",
+        "initial_active_state": false,
+        "codes": "charm_lizard"
+    },
+    {
+        "name": "Skull Charm",
+        "type": "toggle",
+        "img": "images/items/charm_skull.png",
+        "initial_active_state": false,
+        "codes": "charm_skull"
+    },
+    {
+        "name": "Data Modules",
+        "type": "consumable",
+        "img": "images/items/data.png",
+        "max_quantity": 10,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "data"
+    },
+    {
+        "name": "Ancient Duck Figurine",
+        "type": "toggle",
+        "img": "images/items/duck_ancient.png",
+        "initial_active_state": false,
+        "codes": "duck_ancient"
+    },
+    {
+        "name": "Golden Duck Figurine",
+        "type": "toggle",
+        "img": "images/items/duck_gold.png",
+        "initial_active_state": false,
+        "codes": "duck_gold"
+    },
+    {
+        "name": "Mechanical Duck Figurine",
+        "type": "toggle",
+        "img": "images/items/duck_mechanical.png",
+        "initial_active_state": false,
+        "codes": "duck_mechanical"
+    },
+    {
+        "name": "Silver Duck Figurine",
+        "type": "toggle",
+        "img": "images/items/duck_silver.png",
+        "initial_active_state": false,
+        "codes": "duck_silver"
+    },
+    {
+        "name": "Stone Duck Figurine",
+        "type": "toggle",
+        "img": "images/items/duck_stone.png",
+        "initial_active_state": false,
+        "codes": "duck_stone"
+    },
+    {
+        "name": "Orbewa Eggs",
+        "type": "consumable",
+        "img": "images/items/egg.png",
+        "max_quantity": 50,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "egg"
+    },
+    {
+        "name": "Energy Cell",
+        "type": "consumable",
+        "img": "images/items/energy_cell.png",
+        "max_quantity": 1,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "energy_cell"
+    },
+    {
+        "name": "Small Energy Cells",
+        "type": "consumable",
+        "img": "images/items/energy_cell_small.png",
+        "max_quantity": 6,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "energy_cell_small"
+    },
+    {
+        "name": "Forbidden Archives Key",
+        "type": "toggle",
+        "img": "images/items/key_archives.png",
+        "initial_active_state": false,
+        "codes": "key_archives"
+    },
+    {
+        "name": "Dark Triangular Slate",
+        "type": "consumable",
+        "img": "images/items/key_dark_triangle.png",
+        "max_quantity": 4,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "key_dark_triangle"
+    },
+    {
+        "name": "Jigeki Key Pieces",
+        "type": "consumable",
+        "img": "images/items/key_jigeki.png",
+        "max_quantity": 3,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "key_jigeki"
+    },
+    {
+        "name": "Knights Expedition Chest Key",
+        "type": "toggle",
+        "img": "images/items/key_knights.png",
+        "initial_active_state": false,
+        "codes": "key_knights"
+    },
+    {
+        "name": "Triangular Slate",
+        "type": "consumable",
+        "img": "images/items/key_light_triangle.png",
+        "max_quantity": 4,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "key_light_triangle"
+    },
+    {
+        "name": "Umbada's Lost Merchandise Key",
+        "type": "toggle",
+        "img": "images/items/key_merchant_chest.png",
+        "initial_active_state": false,
+        "codes": "key_merchant_chest"
+    },
+    {
+        "name": "Umbada's Trading Outpost Key",
+        "type": "toggle",
+        "img": "images/items/key_merchant_door.png",
+        "initial_active_state": false,
+        "codes": "key_merchant_door"
+    },
+    {
+        "name": "Rusted Cell Key (Floor 1)",
+        "type": "toggle",
+        "img": "images/items/key_prison_1.png",
+        "initial_active_state": false,
+        "codes": "key_prison_1"
+    },
+    {
+        "name": "Tarnished Cell Key (Floor 2)",
+        "type": "toggle",
+        "img": "images/items/key_prison_2.png",
+        "initial_active_state": false,
+        "codes": "key_prison_2"
+    },
+    {
+        "name": "Iryupe Raiders Treasure Key",
+        "type": "toggle",
+        "img": "images/items/key_raiders.png",
+        "initial_active_state": false,
+        "codes": "key_raiders"
+    },
+    {
+        "name": "Endu Shrine Gate Key",
+        "type": "toggle",
+        "img": "images/items/key_shrine.png",
+        "initial_active_state": false,
+        "codes": "key_shrine"
+    },
+    {
+        "name": "Velvet Key Stone",
+        "type": "toggle",
+        "img": "images/items/key_treasure_blue.png",
+        "initial_active_state": false,
+        "codes": "key_treasure_blue"
+    },
+    {
+        "name": "Jade Key Stone",
+        "type": "toggle",
+        "img": "images/items/key_treasure_green.png",
+        "initial_active_state": false,
+        "codes": "key_treasure_green"
+    },
+    {
+        "name": "Blood Key Stone",
+        "type": "toggle",
+        "img": "images/items/key_treasure_red.png",
+        "initial_active_state": false,
+        "codes": "key_treasure_red"
+    },
+    {
+        "name": "Trident Keys",
+        "type": "consumable",
+        "img": "images/items/key_trident.png",
+        "max_quantity": 5,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "key_trident"
+    },
+    {
+        "name": "Knife Belt",
+        "type": "toggle",
+        "img": "images/items/knife_belt.png",
+        "initial_active_state": false,
+        "codes": "knife_belt"
+    },
+    {
+        "name": "Jigeki's Lens",
+        "type": "toggle",
+        "img": "images/items/lens_jigeki.png",
+        "initial_active_state": false,
+        "codes": "lens_jigeki"
+    },
+    {
+        "name": "Puwema's Lens",
+        "type": "toggle",
+        "img": "images/items/lens_puwema.png",
+        "initial_active_state": false,
+        "codes": "lens_puwema"
+    },
+    {
+        "name": "Sipeha's Lens",
+        "type": "toggle",
+        "img": "images/items/lens_sipeha.png",
+        "initial_active_state": false,
+        "codes": "lens_sipeha"
+    },
+    {
+        "name": "Wodaso's Lens",
+        "type": "toggle",
+        "img": "images/items/lens_wodaso.png",
+        "initial_active_state": false,
+        "codes": "lens_wodaso"
+    },
+    {
+        "name": "Mask of Second Sight",
+        "type": "toggle",
+        "img": "images/items/mask.png",
+        "initial_active_state": false,
+        "codes": "mask"
+    },
+    {
+        "name": "Meal Tickets",
+        "type": "consumable",
+        "img": "images/items/meal_ticket.png",
+        "max_quantity": 60,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "meal_ticket"
+    },
+    {
+        "name": "Mementos",
+        "type": "consumable",
+        "img": "images/items/memento.png",
+        "max_quantity": 8,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "memento"
+    },
+    {
+        "name": "Memento Mirror",
+        "type": "toggle",
+        "img": "images/items/mirror.png",
+        "initial_active_state": false,
+        "codes": "mirror"
+    },
+    {
+        "name": "Flying Mushroom Fossil",
+        "type": "toggle",
+        "img": "images/items/mushroom.png",
+        "initial_active_state": false,
+        "codes": "mushroom"
+    },
+    {
+        "name": "Okbujo's Orbs",
+        "type": "consumable",
+        "img": "images/items/okbujos_orb.png",
+        "max_quantity": 3,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "okbujos_orb"
+    },
+    {
+        "name": "Pigeon Fossil",
+        "type": "toggle",
+        "img": "images/items/pigeon.png",
+        "initial_active_state": false,
+        "codes": "pigeon"
+    },
+    {
+        "name": "Royal Orbewa Guard Jewelry",
+        "type": "consumable",
+        "img": "images/items/royal_guard_jewelry.png",
+        "max_quantity": 3,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "royal_guard_jewelry"
+    },
+    {
+        "name": "Fallen Raider's Necklaces",
+        "type": "consumable",
+        "img": "images/items/raider_necklace.png",
+        "max_quantity": 4,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "raider_necklace"
+    },
+    {
+        "name": "Cobalt Blue Seal Breaker",
+        "type": "toggle",
+        "img": "images/items/seal_blue.png",
+        "initial_active_state": false,
+        "codes": "seal_blue"
+    },
+    {
+        "name": "Seal Breaker of Cups",
+        "type": "toggle",
+        "img": "images/items/seal_cup.png",
+        "initial_active_state": false,
+        "codes": "seal_cup"
+    },
+    {
+        "name": "Teal Green Seal Breaker",
+        "type": "toggle",
+        "img": "images/items/seal_green.png",
+        "initial_active_state": false,
+        "codes": "seal_green"
+    },
+    {
+        "name": "Orange Ocre Seal Breaker",
+        "type": "toggle",
+        "img": "images/items/seal_orange.png",
+        "initial_active_state": false,
+        "codes": "seal_orange"
+    },
+    {
+        "name": "Seal Breaker of Pentacles",
+        "type": "toggle",
+        "img": "images/items/seal_pentacle.png",
+        "initial_active_state": false,
+        "codes": "seal_pentacle"
+    },
+    {
+        "name": "Seal Breaker of Swords",
+        "type": "toggle",
+        "img": "images/items/seal_sword.png",
+        "initial_active_state": false,
+        "codes": "seal_sword"
+    },
+    {
+        "name": "Seal Breaker of Wands",
+        "type": "toggle",
+        "img": "images/items/seal_wand.png",
+        "initial_active_state": false,
+        "codes": "seal_wand"
+    },
+    {
+        "name": "Strange Silver Etched Skulls",
+        "type": "consumable",
+        "img": "images/items/skull.png",
+        "max_quantity": 69,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "skull"
+    },
+    {
+        "name": "Sonic Crystal Fossil",
+        "type": "toggle",
+        "img": "images/items/sonic.png",
+        "initial_active_state": false,
+        "codes": "sonic"
+    },
+    {
+        "name": "Unok's Remains",
+        "type": "toggle",
+        "img": "images/items/sword_remains.png",
+        "initial_active_state": false,
+        "codes": "sword_remains"
+    },
+    {
+        "name": "Wing Stone",
+        "type": "toggle",
+        "img": "images/items/teleporter.png",
+        "initial_active_state": false,
+        "codes": "teleporter"
+    },
+    {
+        "name": "Ceremonial Stone Tiaras",
+        "type": "consumable",
+        "img": "images/items/tiara.png",
+        "max_quantity": 4,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "tiara"
+    },
+    {
+        "name": "Black Diamond Claw",
+        "type": "toggle",
+        "img": "images/items/weapon_bdc.png",
+        "initial_active_state": false,
+        "codes": "weapon_bdc"
+    },
+    {
+        "name": "Strange Stone Block",
+        "type": "toggle",
+        "img": "images/items/weapon_block.png",
+        "initial_active_state": false,
+        "codes": "weapon_block"
+    },
+    {
+        "name": "Cestus",
+        "type": "toggle",
+        "img": "images/items/weapon_cestus.png",
+        "initial_active_state": false,
+        "codes": "weapon_cestus"
+    },
+    {
+        "name": "Dagger",
+        "type": "toggle",
+        "img": "images/items/weapon_dagger.png",
+        "initial_active_state": false,
+        "codes": "weapon_dagger"
+    },
+    {
+        "name": "Holy Sword Endu",
+        "type": "toggle",
+        "img": "images/items/weapon_flying_sword_1.png",
+        "initial_active_state": false,
+        "codes": "weapon_flying_sword_1"
+    },
+    {
+        "name": "Iron Fist",
+        "type": "toggle",
+        "img": "images/items/weapon_iron_fist.png",
+        "initial_active_state": false,
+        "codes": "weapon_iron_fist"
+    },
+    {
+        "name": "Jar Hammer",
+        "type": "toggle",
+        "img": "images/items/weapon_jar_hammer.png",
+        "initial_active_state": false,
+        "codes": "weapon_jar_hammer"
+    },
+    {
+        "name": "Pandora",
+        "type": "toggle",
+        "img": "images/items/weapon_pandora.png",
+        "initial_active_state": false,
+        "codes": "weapon_pandora"
+    },
+    {
+        "name": "Wodaso's Power Cube",
+        "type": "toggle",
+        "img": "images/items/weapon_power_cube.png",
+        "initial_active_state": false,
+        "codes": "weapon_power_cube"
+    },
+    {
+        "name": "Okbujo's Judgement",
+        "type": "toggle",
+        "img": "images/items/weapon_okbujo_sword.png",
+        "initial_active_state": false,
+        "codes": "weapon_okbujo_sword"
+    },
+    {
+        "name": "Okbujo's Gaze",
+        "type": "toggle",
+        "img": "images/items/weapon_okbujo_dagger.png",
+        "initial_active_state": false,
+        "codes": "weapon_okbujo_dagger"
+    },
+    {
+        "name": "Azure Torch",
+        "type": "toggle",
+        "img": "images/items/weapon_torch.png",
+        "initial_active_state": false,
+        "codes": "weapon_torch"
+    },
+    {
+        "name": "Trident",
+        "type": "toggle",
+        "img": "images/items/weapon_trident.png",
+        "initial_active_state": false,
+        "codes": "weapon_trident"
+    },
+    {
+        "name": "Wind Gem",
+        "type": "consumable",
+        "img": "images/items/wind_dash.png",
+        "max_quantity": 10,
+        "overlay_font_size": 20,
+        "overlay_background": "#000000",
+        "codes": "wind_dash"
+    }
+]

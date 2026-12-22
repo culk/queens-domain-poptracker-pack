@@ -1,0 +1,254 @@
+[
+    {
+        "name": "Overview",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/overview.jpg"
+    },
+    {
+        "name": "AW Abandoned Lab",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/AW Abandoned Lab.jpg"
+    },
+    {
+        "name": "AW Castle Roof",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/AW Castle Roof.jpg"
+    },
+    {
+        "name": "AW Great Tree Pyramid",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/AW Great Tree Pyramid.jpg"
+    },
+    {
+        "name": "AW Mainland",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/AW Mainland.jpg"
+    },
+    {
+        "name": "AW Record of Sin Ruined Area",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/AW Record of Sin Ruined Area.jpg"
+    },
+    {
+        "name": "DM Lower",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/DM Lower.jpg"
+    },
+    {
+        "name": "DM Upper",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/DM Upper.jpg"
+    },
+    {
+        "name": "IoN Duck Island",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/IoN Duck Island.jpg"
+    },
+    {
+        "name": "IoN Isle of Neasied",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/IoN Isle of Neasied.jpg"
+    },
+    {
+        "name": "IoN Mechanical House Archipelago",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/IoN Mechanical House Archipelago.jpg"
+    },
+    {
+        "name": "OT Surface",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/OT Surface.jpg"
+    },
+    {
+        "name": "OT Underground",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/OT Underground.jpg"
+    },
+    {
+        "name": "PG Lower",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/PG Lower.jpg"
+    },
+    {
+        "name": "PG Upper",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/PG Upper.jpg"
+    },
+    {
+        "name": "RC Rotting Cavern",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/RC Rotting Cavern.jpg"
+    },
+    {
+        "name": "RoS Dungeon Floor 1",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/RoS Dungeon Floor 1.jpg"
+    },
+    {
+        "name": "RoS Floor 2",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/RoS Floor 2.jpg"
+    },
+    {
+        "name": "RoS Floor 3",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/RoS Floor 3.jpg"
+    },
+    {
+        "name": "RoS Floor 4",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/RoS Floor 4.jpg"
+    },
+    {
+        "name": "RoS Floor 5",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/RoS Floor 5.jpg"
+    },
+    {
+        "name": "SC Basement Floor 1",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/SC Basement Floor 1.jpg"
+    },
+    {
+        "name": "SC Floor 2",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/SC Floor 2.jpg"
+    },
+    {
+        "name": "SC Floor 3",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/SC Floor 3.jpg"
+    },
+    {
+        "name": "ToK Basement",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Basement.jpg"
+    },
+    {
+        "name": "ToK Floor 1-2",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 1-2.jpg"
+    },
+    {
+        "name": "ToK Floor 3",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 3.jpg"
+    },
+    {
+        "name": "ToK Floor 4",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 4.jpg"
+    },
+    {
+        "name": "ToK Floor 5",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 5.jpg"
+    },
+    {
+        "name": "ToK Floor 6",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 6.jpg"
+    },
+    {
+        "name": "ToK Floor 7",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 7.jpg"
+    },
+    {
+        "name": "ToK Floor 8",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 8.jpg"
+    },
+    {
+        "name": "ToK Floor 9-10",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Floor 9-10.jpg"
+    },
+    {
+        "name": "ToK Roof",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/ToK Roof.jpg"
+    },
+    {
+        "name": "UW Excavated Halls",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/UW Excavated Halls.jpg"
+    },
+    {
+        "name": "UW Forgotten Dungeon",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/UW Forgotten Dungeon.jpg"
+    },
+    {
+        "name": "UW Cracked Stone Dome",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/UW Cracked Stone Dome.jpg"
+    },
+    {
+        "name": "UW Shrouded Halls",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/UW Shrouded Halls.jpg"
+    },
+    {
+        "name": "VH Main Road",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/VH Main Road.jpg"
+    },
+    {
+        "name": "VH Tree Hollow",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/VH Tree Hollow.jpg"
+    },
+    {
+        "name": "VS Lower",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/VS Lower.jpg"
+    },
+    {
+        "name": "VS Upper",
+        "location_size": 20,
+        "location_border_thickness": 1,
+        "img": "images/maps/VS Upper.jpg"
+    }
+]

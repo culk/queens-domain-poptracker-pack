@@ -1,0 +1,508 @@
+{
+    "ion_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Isle of Neasied",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "IoN Isle of Neasied"
+                    ]
+                }
+            },
+            {
+                "title": "Mechanical House Archipelago",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "IoN Mechanical House Archipelago"
+                    ]
+                }
+            },
+            {
+                "title": "Umbada's Islet",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "IoN Duck Island"
+                    ]
+                }
+            }
+        ]
+    },
+    "ot_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Surface",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "OT Surface"
+                    ]
+                }
+            },
+            {
+                "title": "Underground",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "OT Underground"
+                    ]
+                }
+            }
+        ]
+    },
+    "tok_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Basement",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Basement"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 1-2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 1-2"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 3",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 3"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 4",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 4"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 5",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 5"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 6",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 6"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 7",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 7"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 8",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 8"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 9-10",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Floor 9-10"
+                    ]
+                }
+            },
+            {
+                "title": "Roof",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "ToK Roof"
+                    ]
+                }
+            }
+        ]
+    },
+    "dm_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Upper",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "DM Upper"
+                    ]
+                }
+            },
+            {
+                "title": "Lower",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "DM Lower"
+                    ]
+                }
+            }
+        ]
+    },
+    "vs_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Upper",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "VS Upper"
+                    ]
+                }
+            },
+            {
+                "title": "Lower",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "VS Lower"
+                    ]
+                }
+            }
+        ]
+    },
+    "aw_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Mainland",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "AW Mainland"
+                    ]
+                }
+            },
+            {
+                "title": "Great Tree Pyramid",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "AW Great Tree Pyramid"
+                    ]
+                }
+            },
+            {
+                "title": "Abandoned Lab",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "AW Abandoned Lab"
+                    ]
+                }
+            },
+            {
+                "title": "Record of Sin Ruined Area",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "AW Record of Sin Ruined Area"
+                    ]
+                }
+            },
+            {
+                "title": "Castle Roof",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "AW Castle Roof"
+                    ]
+                }
+            }
+        ]
+    },
+    "sc_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Basement and Floor 1",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "SC Basement Floor 1"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "SC Floor 2"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 3",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "SC Floor 3"
+                    ]
+                }
+            }
+        ]
+    },
+    "vh_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "VH Main Road",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "VH Main Road"
+                    ]
+                }
+            },
+            {
+                "title": "VH Tree Hollow",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "VH Tree Hollow"
+                    ]
+                }
+            }
+        ]
+    },
+    "ros_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Dungeon Level",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RoS Dungeon Floor 1"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 2",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RoS Floor 2"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 3",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RoS Floor 3"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 4",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RoS Floor 4"
+                    ]
+                }
+            },
+            {
+                "title": "Floor 5",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RoS Floor 5"
+                    ]
+                }
+            }
+        ]
+    },
+    "pg_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Upper",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "PG Upper"
+                    ]
+                }
+            },
+            {
+                "title": "Lower",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "PG Lower"
+                    ]
+                }
+            }
+        ]
+    },
+    "uw_tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Shrouded Halls",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "UW Shrouded Halls"
+                    ]
+                }
+            },
+            {
+                "title": "Forgotten Dungeon",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "UW Forgotten Dungeon"
+                    ]
+                }
+            },
+            {
+                "title": "Cracked Stone Dome",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "UW Cracked Stone Dome"
+                    ]
+                }
+            },
+            {
+                "title": "Excavated Halls",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "UW Excavated Halls"
+                    ]
+                }
+            }
+        ]
+    },
+    "tabbed_maps": {
+        "type": "tabbed",
+        "tabs": [
+            {
+                "title": "Isle of Neasied",
+                "content": {
+                    "type": "layout",
+                    "key": "ion_tabbed_maps"
+                }
+            },
+            {
+                "title": "Obmuera Temple",
+                "content": {
+                    "type": "layout",
+                    "key": "ot_tabbed_maps"
+                }
+            },
+            {
+                "title": "Tower of Knowledge",
+                "content": {
+                    "type": "layout",
+                    "key": "tok_tabbed_maps"
+                }
+            },
+            {
+                "title": "Deimpo Mausoleum",
+                "content": {
+                    "type": "layout",
+                    "key": "dm_tabbed_maps"
+                }
+            },
+            {
+                "title": "Ventilation Shaft",
+                "content": {
+                    "type": "layout",
+                    "key": "vs_tabbed_maps"
+                }
+            },
+            {
+                "title": "Ancient World",
+                "content": {
+                    "type": "layout",
+                    "key": "aw_tabbed_maps"
+                }
+            },
+            {
+                "title": "Siraatsu Castle",
+                "content": {
+                    "type": "layout",
+                    "key": "sc_tabbed_maps"
+                }
+            },
+            {
+                "title": "Verdant Hollow",
+                "content": {
+                    "type": "layout",
+                    "key": "vh_tabbed_maps"
+                }
+            },
+            {
+                "title": "Rotting Cavern",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                        "RC Rotting Cavern"
+                    ]
+                }
+            },
+            {
+                "title": "Record of Sin",
+                "content": {
+                    "type": "layout",
+                    "key": "ros_tabbed_maps"
+                }
+            },
+            {
+                "title": "Petrified Garden",
+                "content": {
+                    "type": "layout",
+                    "key": "pg_tabbed_maps"
+                }
+            },
+            {
+                "title": "Underworld",
+                "content": {
+                    "type": "layout",
+                    "key": "uw_tabbed_maps"
+                }
+            }
+        ]
+    }
+}

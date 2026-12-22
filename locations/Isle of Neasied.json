@@ -1,0 +1,1477 @@
+[
+    {
+        "name": "IoN",
+        "chest_unopened_img": "/images/items/chest_close.png",
+        "chest_opened_img": "/images/items/chest_open.png",
+        "children": [
+            {
+                "name": "Starting Beach",
+                "sections": [
+                    {
+                        "name": "Tree Secret Compartment"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 440,
+                        "y": 849
+                    }
+                ]
+            },
+            {
+                "name": "Knight's Encampment",
+                "sections": [
+                    {
+                        "name": "Speak to Knight"
+                    },
+                    {
+                        "name": "On Log Near Soldiers",
+                        "visibility_rules": ["consumables_show"]
+                    },
+                    {
+                        "name": "Crate Near Soldiers",
+                        "item_count": 3,
+                        "visibility_rules": ["consumables_show"]
+                    },
+                    {
+                        "name": "West Side of Tomb Shortcut Door",
+                        "visibility_rules": ["consumables_show"]
+                    },
+                    {
+                        "name": "Skeleton on South Side of Staircase",
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "Knight's Expedition Chest",
+                        "item_count": 2,
+                        "access_rules": ["key_knights"]
+                    },
+                    {
+                        "name": "Ekonta's Memento",
+                        "access_rules": ["aaa, mirror"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 535,
+                        "y": 689
+                    }
+                ]
+            },
+            {
+                "name": "Near Breakable Gate",
+                "sections": [
+                    {
+                        "name": "On Bag",
+                        "visibility_rules": ["consumables_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 394,
+                        "y": 710
+                    }
+                ]
+            },
+            {
+                "name": "Ledge East of Starting Beach",
+                "access_rules": [
+                    "^$dash_length|2",
+                    "^$pandora_jump, ^$dash_length|1"
+                ],
+                "sections": [
+                    {
+                        "name": "On Fallen Raider"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 489,
+                        "y": 881
+                    }
+                ]
+            },
+            {
+                "name": "Ledge West of Starting Beach",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump",
+                    "[alt_logic], $iron_fist_uses:1"
+                ],
+                "sections": [
+                    {
+                        "name": "Near Jars"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 385,
+                        "y": 908
+                    }
+                ]
+            },
+            {
+                "name": "Secret Eye Beach",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump"
+                ],
+                "sections": [
+                    {
+                        "name": "Meal Pedestal"
+                    },
+                    {
+                        "name": "Barrel",
+                        "item_count": 2,
+                        "visibility_rules": ["consumables_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 603,
+                        "y": 817
+                    }
+                ]
+            },
+            {
+                "name": "Main Lower Area",
+                "children": [
+                    {
+                        "name": "Near Crystal Monument",
+                        "sections": [
+                            {
+                                "name": "On Rocks North of Crystal",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 358,
+                                "y": 688
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Path North of Crystal Monument",
+                        "sections": [
+                            {
+                                "name": "Rocks Near Bottom of Wooden Elevator",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 314,
+                                "y": 593
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Path South of Crystal Monument",
+                        "sections": [
+                            {
+                                "name": "Behind Middle Stone Column (Consumable)",
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "Behind Middle Stone Column (Coin)",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 388,
+                                "y": 796
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Tower North of Destroyed Bridge To Temple",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            },
+                            {
+                                "name": "Barrel",
+                                "item_count": 2,
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "Behind Chest",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 272,
+                                "y": 875
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Shipwreck Rock",
+                        "sections": [
+                            {
+                                "name": "Hanging on Tree"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 94,
+                                "y": 372
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Skeleton Secret Wall",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "On Ground",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 257,
+                                "y": 354
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Northeast End of Beach",
+                        "sections": [
+                            {
+                                "name": "Behind Ruble",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 358,
+                                "y": 266
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ruin South of Destroyed Bridge to Tower",
+                        "sections": [
+                            {
+                                "name": "Near Skeleton",
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "Barrel (Consumable)",
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "Barrel (Coin)",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 391,
+                                "y": 257
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Corner Southeast of Large Tree",
+                        "sections": [
+                            {
+                                "name": "Near Skeletons",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 508,
+                                "y": 512
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Corner Northeast of Large Tree",
+                        "sections": [
+                            {
+                                "name": "Crate (Consumable)",
+                                "item_count": 2,
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "Crate (Coin)",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 502,
+                                "y": 413
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Ledge North of Crystal Monument",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump",
+                    "[alt_logic], $iron_fist_uses:1"
+                ],
+                "sections": [
+                    {
+                        "name": "Meal Pedestal"
+                    },
+                    {
+                        "name": "Near Pedestal",
+                        "visibility_rules": ["consumables_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 362,
+                        "y": 658
+                    }
+                ]
+            },
+            {
+                "name": "Endu Shrine Gate",
+                "access_rules": ["^$has_throw_weapon"],
+                "sections": [
+                    {
+                        "name": "Near Corpse",
+                        "visibility_rules": ["coins_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 180,
+                        "y": 220
+                    }
+                ]
+            },
+            {
+                "name": "Wodaso Tomb (Underground)",
+                "access_rules": ["^$has_throw_weapon"],
+                "sections": [
+                    {
+                        "name": "Near Entrance",
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "First Side Room Barrel 1",
+                        "visibility_rules": ["consumables_show"]
+                    },
+                    {
+                        "name": "First Side Room Barrel 2",
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "Second Side Room Chest"
+                    },
+                    {
+                        "name": "Room Before Stairs to Tomb Room",
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "On Tomb"
+                    },
+                    {
+                        "name": "Chest Tomb Room"
+                    },
+                    {
+                        "name": "Near Base of Elevator",
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "Northeast Secret Room Meal Pedestal",
+                        "access_rules": ["mask, charm_meal"]
+                    },
+                    {
+                        "name": "Northeast Secret Room Near Pedestal",
+                        "access_rules": ["mask, charm_meal"],
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "Sipeha Secret Room",
+                        "access_rules": ["mask, lens_sipeha"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 419,
+                        "y": 524
+                    }
+                ]
+            },
+            {
+                "name": "Large Tree Before Tomb",
+                "access_rules": ["@IoN/Central Blue Flame Beacon"],
+                "sections": [
+                    {
+                        "name": "Top of Tree",
+                        "visibility_rules": ["consumables_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 424,
+                        "y": 463
+                    }
+                ]
+            },
+            {
+                "name": "White Tree Cave (Underground)",
+                "access_rules": ["mask, lens_sipeha"],
+                "sections": [
+                    {
+                        "name": "Meal Pedestal Before Trident Door"
+                    },
+                    {
+                        "name": "Barrel (Consumable)",
+                        "visibility_rules": ["consumables_show"]
+                    },
+                    {
+                        "name": "Barrel (Coin)",
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "Meal Pedestal After Trident Door",
+                        "access_rules": ["key_trident:5"]
+                    },
+                    {
+                        "name": "In Shrine Under Stairs",
+                        "access_rules": ["key_trident:5"],
+                        "visibility_rules": ["coins_show"]
+                    },
+                    {
+                        "name": "White Tree Guardian Drop",
+                        "access_rules": ["key_trident:5"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 447,
+                        "y": 597
+                    }
+                ]
+            },
+            {
+                "name": "Endu Shrine",
+                "access_rules": [
+                    "key_shrine",
+                    "^$dash_length|2",
+                    "^$pandora_jump",
+                    "^$iron_fist_dash_length|2"
+                ],
+                "children": [
+                    {
+                        "name": "Endu Shrine Arena",
+                        "sections": [
+                            {
+                                "name": "Shrine Guardian Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 146,
+                                "y": 186
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Endu Shrine",
+                        "sections": [
+                            {
+                                "name": "Shrine Pedestal"
+                            },
+                            {
+                                "name": "Shrine Roof (Skull)",
+                                "access_rules": [
+                                    "@ToK/Wing Altar, ^$dash_length|3",
+                                    "@ToK/Wing Altar, ^$iron_fist_dash_length|3",
+                                    "@ToK/Wing Altar, ^$iron_fist_dash_length|2, $uppercut_uses:1",
+                                    "@ToK/Wing Altar, ^$pandora_jump"
+                                ]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 66,
+                                "y": 67
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Central Blue Flame Beacon",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump"
+                ],
+                "children": [
+                    {
+                        "name": "Large Tree North of Ratty Bug Statue",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            },
+                            {
+                                "name": "Top of Tree (Consumable)",
+                                "access_rules": ["^$dash_length|1"],
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "Top of Tree (Coin)",
+                                "access_rules": ["^$dash_length|1"],
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 260,
+                                "y": 634
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southwest of Ratty Bug Statue",
+                        "sections": [
+                            {
+                                "name": "Crate",
+                                "item_count": 2,
+                                "visibility_rules": ["consumables_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 247,
+                                "y": 802
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southwest of Gate to Wing Altar",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            },
+                            {
+                                "name": "Chest (Coin)",
+                                "item_count": 2,
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 278,
+                                "y": 546
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Below Stairs to Blue Flame Beacon",
+                        "sections": [
+                            {
+                                "name": "Mimic Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 302,
+                                "y": 430
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Near Gargoyle",
+                        "sections": [
+                            {
+                                "name": "Crate",
+                                "visibility_rules": ["consumables_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 236,
+                                "y": 462
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Skeleton Tower South of Ratty Bug Statue",
+                        "sections": [
+                            {
+                                "name": "On Platter (Consumable)",
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "On Platter (Coin)",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 281,
+                                "y": 853
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Iron Gate Tower Southeast of Ratty Bug Statue",
+                        "access_rules": [
+                            "^$dash_length|2",
+                            "^$pandora_jump, ^$dash_length|1",
+                            "^$iron_fist_dash_length|1"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Barrel",
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "In Bowl",
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 374,
+                                "y": 860
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Blue Flame Beacon Broken Ledge",
+                "access_rules": [
+                    "^$dash_length|8",
+                    "^$pandora_jump, ^$dash_length|5",
+                    "^$iron_fist_dash_length|7"
+                ],
+                "sections": [
+                    {
+                        "name": "On Ledge (Skull)"
+                    },
+                    {
+                        "name": "On Ledge (Coin)",
+                        "visibility_rules": ["coins_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 272,
+                        "y": 505
+                    }
+                ]
+            },
+            {
+                "name": "Wing Altar",
+                "access_rules": [
+                    "@OT/Wing Altar",
+                    "^$dash_length|2",
+                    "[alt_logic], ^$dash_length|1"
+                ],
+                "children": [
+                    {
+                        "name": "Skeleton Northwest of Wing Altar",
+                        "sections": [
+                            {
+                                "name": "On Skeleton",
+                                "visibility_rules": ["consumables_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 320,
+                                "y": 340
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge West of Wing Altar",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 284,
+                                "y": 370
+                            }
+                        ]
+                    },
+                    {
+                        "name": "North End of Ledge Just Below Wing Altar",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 348,
+                                "y": 327
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Cave Below Wing Altar",
+                "access_rules": ["@IoN/Central Blue Flame Beacon"],
+                "sections": [
+                    {
+                        "name": "Meal Pedestal"
+                    },
+                    {
+                        "name": "On Skeleton on Ledge Facing Endu Shrine",
+                        "visibility_rules": ["coins_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 296,
+                        "y": 400
+                    }
+                ]
+            },
+            {
+                "name": "Cemetery Path",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump"
+                ],
+                "children": [
+                    {
+                        "name": "Ledge South of Archway",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 398,
+                                "y": 647
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Large Rock",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 431,
+                                "y": 571
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Just Below Cemetery Crystal Monument",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 527,
+                                "y": 390
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Cemetery",
+                "access_rules": [
+                    "^$dash_length|1",
+                    "^$pandora_jump"
+                ],
+                "children": [
+                    {
+                        "name": "Cemetery Cave (Underground)",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal on Cave Entrance Ledge"
+                            },
+                            {
+                                "name": "Pillar Room Central Pedestal"
+                            },
+                            {
+                                "name": "Pillar Room Pedestal on North Wall"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 959,
+                                "y": 437
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Cemetery Arena Down Secret Stairs",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 951,
+                                "y": 491
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Northeast of Crystal Monument",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 580,
+                                "y": 381
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Wind Gem Shrine",
+                        "sections": [
+                            {
+                                "name": "Pedestal"
+                            },
+                            {
+                                "name": "On Roof (Consumable)",
+                                "access_rules": [
+                                    "@DM/Entrance Hall",
+                                    "@IoN/Mausoleum Roof",
+                                    "@IoN/Wing Altar, ^$dash_length|3",
+                                    "@IoN/Wing Altar, ^$pandora_jump, ^$dash_length|2",
+                                    "@IoN/Wing Altar, ^$pandora_jump, $uppercut_uses:1",
+                                    "@IoN/Wing Altar, ^$iron_fist_dash_length|2"
+                                ],
+                                "visibility_rules": ["consumables_show"]
+                            },
+                            {
+                                "name": "On Roof (Coin)",
+                                "access_rules": [
+                                    "@DM/Entrance Hall",
+                                    "@IoN/Mausoleum Roof",
+                                    "@IoN/Wing Altar, ^$dash_length|3",
+                                    "@IoN/Wing Altar, ^$pandora_jump, ^$dash_length|2",
+                                    "@IoN/Wing Altar, ^$pandora_jump, $uppercut_uses:1",
+                                    "@IoN/Wing Altar, ^$iron_fist_dash_length|2"
+                                ],
+                                "visibility_rules": ["coins_show"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 525,
+                                "y": 313
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Northeast Side of Blue Flame Beacon Stairs",
+                        "sections": [
+                            {
+                                "name": "Secret Room"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 907,
+                                "y": 409
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Outside Locked Tomb",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 987,
+                                "y": 519
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Jigeki Secret Room",
+                        "access_rules": ["mask, lens_jigeki"],
+                        "sections": [
+                            {
+                                "name": "On Fallen Raider"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 793,
+                                "y": 534
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Orange Seal Room",
+                        "access_rules": ["seal_orange"],
+                        "sections": [
+                            {
+                                "name": "Data Module"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 650,
+                                "y": 350
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Broken Bridge Piece",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 594,
+                                "y": 156
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Near Knowledge Keeper Skeleton",
+                        "sections": [
+                            {
+                                "name": "Crate"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 512,
+                                "y": 254
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Cemetery Blue Flame Beacon",
+                "access_rules": [
+                    "^$dash_length|2",
+                    "^$pandora_jump, ^$dash_length|1",
+                    "^$iron_fist_dash_length|2"
+                ],
+                "children": [
+                    {
+                        "name": "Southwest Ledge Above Cemetery",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 532,
+                                "y": 578
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Mossy Golem Ledge",
+                        "sections": [
+                            {
+                                "name": "Mossy Golem Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 554,
+                                "y": 812
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Structure on Ledge Above Cemetery",
+                "access_rules": [
+                    "@DM/Entrance Hall",
+                    "[alt_logic], $uppercut_uses:1, wind_dash:2"
+                ],
+                "sections": [
+                    {
+                        "name": "Egg Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 577,
+                        "y": 601
+                    }
+                ]
+            },
+            {
+                "name": "Easternmost Pillar",
+                "access_rules": ["@DM/Entrance Hall, ^$dash_length|1, mask, charm_skull"],
+                "sections": [
+                    {
+                        "name": "On Top of Pillar"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 810,
+                        "y": 478
+                    }
+                ]
+            },
+            {
+                "name": "Below Mossy Golem Ledge",
+                "access_rules": [
+                    "IoN/Cemetery Blue Flame Beacon",
+                    "IoN/Central Blue Flame Beacon/Iron Gate Tower Southeast of Ratty Bug Statue"
+                ],
+                "sections": [
+                    {
+                        "name": "Near Treasure Hunter's Note",
+                        "visibility_rules": ["coins_show"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 578,
+                        "y": 724
+                    }
+                ]
+            },
+            {
+                "name": "Wodaso Secret Room Below Mossy Golem Ledge",
+                "access_rules": ["@IoN/Below Mossy Golem Ledge, mask, lens_wodaso"],
+                "sections": [
+                    {
+                        "name": "Chest"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 490,
+                        "y": 789
+                    }
+                ]
+            },
+            {
+                "name": "Mausoleum Roof",
+                "access_rules": [
+                    "@DM/Entrance Hall, wind_dash:2",
+                    "@DM/Entrance Hall, [alt_logic], $uppercut_uses:1, wind_dash:1",
+                    "mushroom"
+                ],
+                "children": [
+                    {
+                        "name": "Prostrating Skeleton on Small Rock Ledge",
+                        "sections": [
+                            {
+                                "name": "In Bowl"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 587,
+                                "y": 739
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Mausoleum Roof East End",
+                        "sections": [
+                            {
+                                "name": "Noble Sentinel Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 965,
+                                "y": 664
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Mausoleum Roof Center",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 776,
+                                "y": 659
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Mausoleum Bridge Middle Rooftop",
+                        "access_rules": [
+                            "IoN/Mausoleum Roof, ^$dash_length|3, mask, charm_skull",
+                            "IoN/Mausoleum Roof, ^$pandora_jump, ^$dash_length|2, mask, charm_skull",
+                            "IoN/Mausoleum Roof, ^$iron_fist_dash_length|2, $uppercut_uses:1, mask, charm_skull"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Southeastern Edge of Roof"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Isle of Neasied",
+                                "x": 625,
+                                "y": 419
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Northeast Ledge Above Cemetery",
+                "access_rules": ["@DM/Entrance Hall"],
+                "sections": [
+                    {
+                        "name": "Egg Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Isle of Neasied",
+                        "x": 709,
+                        "y": 296
+                    }
+                ]
+            },
+            {
+                "name": "Mechanical House Archipelago Upper",
+                "access_rules": [
+                    "@IoN/Mausoleum Roof, ^$dash_length|3",
+                    "@IoN/Mausoleum Roof, ^$pandora_jump",
+                    "@IoN/Mausoleum Roof, ^$iron_fist_dash_length|2",
+                    "@IoN/Cemetery Blue Flame Beacon, ^$dash_length|5",
+                    "@IoN/Cemetery Blue Flame Beacon, ^$pandora_jump, ^$dash_length|4",
+                    "@IoN/Cemetery Blue Flame Beacon, ^$pandora_jump, $uppercut_uses:2, wind_dash:1",
+                    "@IoN/Cemetery Blue Flame Beacon, ^$iron_fist_dash_length|4"
+                ],
+                "children": [
+                    {
+                        "name": "Archipelago First Isle",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 40,
+                                "y": 117
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Archipelago Second Isle Chimney",
+                        "sections": [
+                            {
+                                "name": "Top of Chimney"
+                            },
+                            {
+                                "name": "On Rocks"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 259,
+                                "y": 349
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Archipelago Second Isle Southern Ledge",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 271,
+                                "y": 469
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Mechanical House Roof",
+                        "access_rules": [
+                            "^$dash_length|8",
+                            "^$pandora_jump, ^$dash_length|4",
+                            "^$pandora_jump, ^$dash_length|4",
+                            "^$iron_fist_dash_length|7",
+                            "[alt_logic], $iron_fist_uses:4, wind_dash:3",
+                            "^$iron_fist_dash_length|6, $uppercut_uses:1"
+                        ],
+                        "sections": [
+                            {
+                                "name": "On Rubble South End"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 575,
+                                "y": 788
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Mechanical House Archipelago Lower",
+                "access_rules": [
+                    "@IoN/Mechanical House Archipelago Upper",
+                    "@IoN/Cemetery Blue Flame Beacon, ^$pandora_jump, ^$dash_length|2"
+                ],
+                "children": [
+                    {
+                        "name": "Archipelago Second Isle Center Drop",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 251,
+                                "y": 394
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Inside Mechanical House",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 523,
+                                "y": 767
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southeast of Mechanical House",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Mechanical House Archipelago",
+                                "x": 630,
+                                "y": 788
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Duck Island",
+                "access_rules": [
+                    "aaa_any_duck, key_merchant_door",
+                    "@IoN/Mausoleum Roof, ^$dash_length|9",
+                    "@IoN/Mausoleum Roof, ^$pandora_jump, ^$dash_length|1",
+                    "@IoN/Mausoleum Roof, ^$iron_fist_dash_length|8"
+                ],
+                "children": [
+                    {
+                        "name": "Northeast Side of Island",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Duck Island",
+                                "x": 664,
+                                "y": 228
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Bridge to Store",
+                        "sections": [
+                            {
+                                "name": "Forgotten Sentinel Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Duck Island",
+                                "x": 788,
+                                "y": 621
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Upper Cave Opening",
+                        "sections": [
+                            {
+                                "name": "Chest",
+                                "item_count": 2
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Duck Island",
+                                "x": 210,
+                                "y": 543
+                            }
+                        ]
+                    },
+                    {
+                        "name": "High Western Ledge",
+                        "access_rules": [
+                            "^$dash_length|6",
+                            "^$pandora_jump, wind_dash:4",
+                            "^$iron_fist_dash_length|5"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Duck Island",
+                                "x": 239,
+                                "y": 306
+                            }
+                        ]
+                    },
+                    {
+                        "name": "High Southern Ledge",
+                        "access_rules": ["key_merchant_chest"],
+                        "sections": [
+                            {
+                                "name": "Duck Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Duck Island",
+                                "x": 452,
+                                "y": 902
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Behind Shop",
+                        "sections": [
+                            {
+                                "name": "On Skeleton"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "IoN Duck Island",
+                                "x": 1212,
+                                "y": 362
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

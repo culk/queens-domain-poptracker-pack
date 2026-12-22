@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Alt Logic",
+        "type": "toggle",
+        "img": "images/items/setting_alt_logic.png",
+        "initial_active_state": false,
+        "codes": "alt_logic"
+    },
+    {
+        "name": "Hard Logic",
+        "type": "toggle",
+        "img": "images/items/setting_hard_logic.png",
+        "initial_active_state": false,
+        "codes": "hard_logic"
+    }
+]
