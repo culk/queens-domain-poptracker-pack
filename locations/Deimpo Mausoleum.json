@@ -6,62 +6,812 @@
         "children": [
             {
                 "name": "Entrance Hall",
-                "access_rules": ["@IoN/Mechanical House Archipelago Lower"],
+                "access_rules": [
+                    "@IoN/Mausoleum Bridge South",
+                    "@DM/Mechanical Spider Room",
+                    "@DM/Grand Hallway"
+                ],
                 "children": [
                     {
-                        "name": "XXX",
+                        "name": "Puwema Secret Room South Side of Stairs",
+                        "access_rules": ["mask, lens_puwema"],
                         "sections": [
                             {
-                                "name": "YYY"
-                            },
+                                "name": "On Grave"
+                            }
                         ],
                         "map_locations": [
                             {
                                 "map": "DM Upper",
-                                "x": 999,
-                                "y": 999
+                                "x": 378,
+                                "y": 412
                             }
                         ]
                     },
-                ]
-            },
-            {
-                "name": "ZZZ",
-                "access_rules": ["aaa"],
-                "children": [
                     {
-                        "name": "XXX",
+                        "name": "High Southern Ledge",
                         "sections": [
                             {
-                                "name": "YYY"
-                            },
+                                "name": "Meal Pedestal"
+                            }
                         ],
                         "map_locations": [
                             {
                                 "map": "DM Upper",
-                                "x": 999,
-                                "y": 999
+                                "x": 389,
+                                "y": 462
                             }
                         ]
                     },
+                    {
+                        "name": "Secret Room in Crumbling Stairs Near Candles",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            },
+                            {
+                                "name": "Between Two Unbreakable Pots in NW Corner"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 457,
+                                "y": 386
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Webbed Hallway",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 491,
+                                "y": 441
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Spider Tunnels Ledge in Dropdown",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 385,
+                                "y": 193
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Spider Tunnels Behind Bars",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 215,
+                                "y": 266
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Spider Tunnels Lower Ledge",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 456,
+                                "y": 240
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Jigeki Shrine (Down Pillar Secret Compartment)",
+                        "sections": [
+                            {
+                                "name": "Statue Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 318,
+                                "y": 297
+                            }
+                        ]
+                    }
                 ]
             },
             {
-                "name": "XXX",
-                "access_rules": ["aaa"],
+                "name": "Mechanical Spider Room",
+                "access_rules": [
+                    "@IoN/Cemetery Tower Dropdown",
+                    "aaa_shrouded_halls_jumps, ^$dash_length|4"
+                ],
                 "sections": [
                     {
-                        "name": "YYY"
-                    },
+                        "name": "Meal Pedestal"
+                    }
                 ],
                 "map_locations": [
                     {
                         "map": "DM Upper",
-                        "x": 999,
-                        "y": 999
+                        "x": 242,
+                        "y": 117
                     }
                 ]
             },
+            {
+                "name": "Grand Hallway",
+                "access_rules": [
+                    "@DM/Entrance Hall",
+                    "@DM/Northeast Grand Stairwell",
+                    "@DM/Wing Altar"
+                ],
+                "children": [
+                    {
+                        "name": "South Hallway",
+                        "sections": [
+                            {
+                                "name": "Chest Behind Stone Column"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 436,
+                                "y": 642
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Locked Wodaso Tunnel",
+                        "access_rules": ["mask, lens_wodaso"],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal 1"
+                            },
+                            {
+                                "name": "Meal Pedestal 2"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 424,
+                                "y": 547
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Orange Seal Room",
+                        "access_rules": ["seal_orange"],
+                        "sections": [
+                            {
+                                "name": "Data Module"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 703,
+                                "y": 386
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Contraption Room",
+                "access_rules": ["@DM/Grand Hallway"],
+                "children": [
+                    {
+                        "name": "Southeast Golem Cave",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 814,
+                                "y": 617
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Southeast Lever Room",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop (In Coffin)"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 709,
+                                "y": 646
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Skeleton Secret Room by Bat Statue",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            },
+                            {
+                                "name": "In Coffin"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 555,
+                                "y": 337
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Jigeki Secret Room",
+                        "access_rules": ["^$dash_length|1, mask, lens_jigeki"],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 747,
+                                "y": 645
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Wind Gem Shrine",
+                        "access_rules": ["^$dash_length|1"],
+                        "sections": [
+                            {
+                                "name": "Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 529,
+                                "y": 705
+                            }
+                        ]
+                    },
+                    {
+                        "name": "High Coffin Bridge",
+                        "access_rules": [
+                            "^$dash_length|4",
+                            "^$pandora_jump, ^$dash_length|3",
+                            "^$pandora_jump, $uppercut_uses:2",
+                            "^$iron_fist_dash_length|3"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 496,
+                                "y": 551
+                            }
+                        ]
+                    },
+                    {
+                        "name": "High Skeleton Ledge",
+                        "access_rules": [
+                            "mushroom",
+                            "[alt_logic], ^$dash_length|7"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Near Sad Skeleton"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 787,
+                                "y": 545
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Northeast Grand Stairwell",
+                "access_rules": [
+                    "@DM/Contraption Room, ^$dash_length|4",
+                    "@DM/Contraption Room, ^$pandora_jump, ^$dash_length|3",
+                    "@DM/Contraption Room, ^$pandora_jump, $uppercut_uses:2",
+                    "@DM/Contraption Room, ^$iron_fist_dash_length|3",
+                    "@DM/Lower Area"
+                ],
+                "children": [
+                    {
+                        "name": "Golem Ambush Room",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 643,
+                                "y": 282
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Lower Area",
+                "access_rules": [
+                    "@DM/Northeast Grand Stairwell"
+                ],
+                "children": [
+                    {
+                        "name": "Back of Large Coffin Room",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 697,
+                                "y": 288
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Above Cavern Entrance",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 633,
+                                "y": 541
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Below Dropdown",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 701,
+                                "y": 695
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Purple Skeleton Ledge",
+                        "sections": [
+                            {
+                                "name": "On Skeleton"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 838,
+                                "y": 335
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Blue Lantern Ledge",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 721,
+                                "y": 396
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Puwema's Rest Room",
+                        "sections": [
+                            {
+                                "name": "Peha"
+                            },
+                            {
+                                "name": "Peha's Memento",
+                                "access_rules": ["mirror"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 933,
+                                "y": 472
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Above Puwema's Rest Room",
+                        "access_rules": [
+                            "^$dash_length|3",
+                            "[alt_logic], ^$dash_length|2",
+                            "^$iron_fist_dash_length|2"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 1009,
+                                "y": 454
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Puwema Secret Door",
+                        "access_rules": ["mask, lens_puwema"],
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 953,
+                                "y": 530
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Excavated Statue Room",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 877,
+                                "y": 665
+                            }
+                        ]
+                    },
+                    {
+                        "name": "By Knights on Walkway",
+                        "access_rules": ["key_knights"],
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 804,
+                                "y": 491
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Under Walkway",
+                        "sections": [
+                            {
+                                "name": "Star Lizard Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 806,
+                                "y": 656
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Wodaso Temple Secret Room",
+                        "access_rules": ["mask, lens_wodaso, weapon_block"],
+                        "sections": [
+                            {
+                                "name": "Cube Upgrade Station"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 492,
+                                "y": 564
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Southwest Grand Stairwell",
+                "access_rules": [
+                    "@IoN/Mechanical House Archipelago Lower",
+                    "@DM/Lower Area",
+                    "@DM/Grand Hallway, [alt_logic], $uppercut_uses:1"
+                ],
+                "children": [
+                    {
+                        "name": "Blue Flame Sconce Room",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 338,
+                                "y": 630
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Skeleton Secret Room",
+                        "access_rules": [
+                            "[alt_logic]",
+                            "mask, charm_meal"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 339,
+                                "y": 707
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Silver Slime Ledge",
+                        "access_rules": [
+                            "wind_dash:1",
+                            "$uppercut_uses:2"
+                        ],
+                        "sections": [
+                            {
+                                "name": "Metallic Pus Bag Drop"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 314,
+                                "y": 490
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Ledge Above Puwema Statue",
+                        "sections": [
+                            {
+                                "name": "Egg Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 252,
+                                "y": 666
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Puwema Statue",
+                        "sections": [
+                            {
+                                "name": "On Stone Head Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 192,
+                                "y": 694
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Corner West of Memorial Sculpture",
+                        "sections": [
+                            {
+                                "name": "Chest"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 145,
+                                "y": 784
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Gagi's Kitchen",
+                        "sections": [
+                            {
+                                "name": "In Bowl Over Fire",
+                                "access_rules": [
+                                    "[alt_logic]",
+                                    "mask, charm_meal"
+                                ]
+                            },
+                            {
+                                "name": "In Bowl on South Wall Shelf"
+                            },
+                            {
+                                "name": "On Barrel in Back Room"
+                            },
+                            {
+                                "name": "10 Meal Tickets Reward",
+                                "access_rules": ["meal_ticket:10"]
+                            },
+                            {
+                                "name": "20 Meal Tickets Reward",
+                                "access_rules": ["meal_ticket:20"]
+                            },
+                            {
+                                "name": "30 Meal Tickets Reward",
+                                "access_rules": ["meal_ticket:30"]
+                            },
+                            {
+                                "name": "40 Meal Tickets Reward",
+                                "access_rules": ["meal_ticket:40"]
+                            },
+                            {
+                                "name": "50 Meal Tickets Reward",
+                                "access_rules": ["meal_ticket:50"]
+                            },
+                            {
+                                "name": "60 Meal Tickets Reward",
+                                "access_rules": ["meal_ticket:60"]
+                            },
+                            {
+                                "name": "Gagi's Memento",
+                                "access_rules": ["meal_ticket:60, mirror"]
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 78,
+                                "y": 679
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Bottom of Stairwell",
+                        "sections": [
+                            {
+                                "name": "Meal Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Lower",
+                                "x": 147,
+                                "y": 532
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Jade Treasure Vault",
+                        "access_rules": ["key_treasure_green"],
+                        "sections": [
+                            {
+                                "name": "On Pedestal"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 478,
+                                "y": 907
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Wing Altar",
+                "access_rules": ["@DM/Southwest Grand Stairwell"],
+                "children": [
+                    {
+                        "name": "South Side of Rubble",
+                        "sections": [
+                            {
+                                "name": "On Bag"
+                            }
+                        ],
+                        "map_locations": [
+                            {
+                                "map": "DM Upper",
+                                "x": 480,
+                                "y": 736
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Siraatsu's Tomb",
+                "access_rules": ["@DM/Lower Area, mask, lens_puwema"],
+                "sections": [
+                    {
+                        "name": "Inside Coffin",
+                        "access_rules": [
+                            "mushroom",
+                            "[alt_logic], $uppercut_uses:1",
+                            "[alt_logic], wind_dash:3",
+                            "^$iron_fist_dash_length|3"
+                        ]
+                    },
+                    {
+                        "name": "Next to Gius"
+                    },
+                    {
+                        "name": "Gius's Memento",
+                        "access_rules": ["mirror"]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "DM Lower",
+                        "x": 239,
+                        "y": 934
+                    }
+                ]
+            }
         ]
     }
 ]

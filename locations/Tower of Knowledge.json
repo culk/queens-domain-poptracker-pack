@@ -27,7 +27,7 @@
             {
                 "name": "Ledge Northeast Side of Tower",
                 "access_rules": [
-                    "@ToK/Floor 5, ^$dash_length|2",
+                    "@ToK/Floor 5, ^$dash_length|1",
                     "@ToK/Floor 5, ^$pandora_jump",
                     "@ToK/Floor 5, [alt_logic], $iron_fist_uses:1",
                     "[alt_logic], $uppercut_uses:1, wind_dash:1",
@@ -50,10 +50,7 @@
                 "name": "Floor 1",
                 "access_rules": [
                     "@IoN/Central Blue Flame Beacon, @IoN/Cemetery Blue Flame Beacon, @OT/Wing Altar, ^$has_azure_flame",
-                    "@DM/Entrance Hall, ^$dash_length|3",
-                    "@DM/Entrance Hall, $pandora_jump, ^$dash_length|2",
-                    "@DM/Entrance Hall, ^$iron_fist_dash_length|3",
-                    "@DM/Entrance Hall, ^$iron_fist_dash_length|2, $uppercut_uses:1",
+                    "@ToK/Mausoleum Bridge North",
                     "aaa_underworld_excavated"
                 ],
                 "children": [
@@ -200,7 +197,7 @@
                         ]
                     },
                     {
-                        "name": "Blood Key Vault",
+                        "name": "Blood Treasure Vault",
                         "access_rules": [
                             "aaa_underworld_excavated, ^$has_acid_dagger, key_treasure_red"
                         ],
@@ -332,7 +329,7 @@
                 "name": "Floor 5",
                 "access_rules": [
                     "@ToK/Floor 3, ^$has_azure_flame",
-                    "@ToK/Floor 3, ^$dash_length|4",
+                    "@ToK/Floor 3, [alt_logic], ^$dash_length|4",
                     "@ToK/Floor 3, ^$iron_fist_dash_length|4",
                     "@ToK/Floor 3, [hard_logic], ^$iron_fist_dash_length|2, $uppercut_uses:2"
                 ],
@@ -566,13 +563,13 @@
                 ]
             },
             {
-                "name": "Mausoleum Bridge",
+                "name": "Mausoleum Bridge North",
                 "access_rules": [
                     "@ToK/Library, ^$has_acid_dagger",
-                    "@DM/Entrance Hall, ^$dash_length|3",
-                    "@DM/Entrance Hall, $pandora_jump, ^$dash_length|2",
-                    "@DM/Entrance Hall, ^$iron_fist_dash_length|3",
-                    "@DM/Entrance Hall, ^$iron_fist_dash_length|2, $uppercut_uses:1"
+                    "@IoN/Mausoleum Bridge South, ^$dash_length|3",
+                    "@IoN/Mausoleum Bridge South, $pandora_jump, ^$dash_length|2",
+                    "@IoN/Mausoleum Bridge South, ^$iron_fist_dash_length|3",
+                    "@IoN/Mausoleum Bridge South, ^$iron_fist_dash_length|2, $uppercut_uses:1"
                 ],
                 "children": [
                     {

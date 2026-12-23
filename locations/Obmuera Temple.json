@@ -121,7 +121,7 @@
                 ]
             },
             {
-                "name": "Secret Door Northeast of Temple Entrance",
+                "name": "Skeleton Secret Door Northeast of Temple Entrance",
                 "sections": [
                     {
                         "name": "Meal Pedestal"
@@ -757,7 +757,7 @@
                 "access_rules": ["@OT/Lift Room"],
                 "children": [
                     {
-                        "name": "Secret Room Southeast Side of Stairs",
+                        "name": "Skeleton Secret Room Southeast Side of Stairs",
                         "sections": [
                             {
                                 "name": "Meal Pedestal"

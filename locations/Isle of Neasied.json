@@ -899,7 +899,7 @@
                             {
                                 "name": "On Roof (Consumable)",
                                 "access_rules": [
-                                    "@DM/Entrance Hall",
+                                    "@IoN/Mausoleum Bridge South",
                                     "@IoN/Mausoleum Roof",
                                     "@IoN/Wing Altar, ^$dash_length|3",
                                     "@IoN/Wing Altar, ^$pandora_jump, ^$dash_length|2",
@@ -911,7 +911,7 @@
                             {
                                 "name": "On Roof (Coin)",
                                 "access_rules": [
-                                    "@DM/Entrance Hall",
+                                    "@IoN/Mausoleum Bridge South",
                                     "@IoN/Mausoleum Roof",
                                     "@IoN/Wing Altar, ^$dash_length|3",
                                     "@IoN/Wing Altar, ^$pandora_jump, ^$dash_length|2",
@@ -933,7 +933,7 @@
                         "name": "Northeast Side of Blue Flame Beacon Stairs",
                         "sections": [
                             {
-                                "name": "Secret Room"
+                                "name": "Skeleton Secret Room"
                             }
                         ],
                         "map_locations": [
@@ -1066,7 +1066,7 @@
             {
                 "name": "Structure on Ledge Above Cemetery",
                 "access_rules": [
-                    "@DM/Entrance Hall",
+                    "@IoN/Mausoleum Bridge South",
                     "[alt_logic], $uppercut_uses:1, wind_dash:2"
                 ],
                 "sections": [
@@ -1084,7 +1084,9 @@
             },
             {
                 "name": "Easternmost Pillar",
-                "access_rules": ["@DM/Entrance Hall, ^$dash_length|1, mask, charm_skull"],
+                "access_rules": [
+                    "@IoN/Mausoleum Bridge South, ^$dash_length|1, mask, charm_skull"
+                ],
                 "sections": [
                     {
                         "name": "On Top of Pillar"
@@ -1101,8 +1103,8 @@
             {
                 "name": "Below Mossy Golem Ledge",
                 "access_rules": [
-                    "IoN/Cemetery Blue Flame Beacon",
-                    "IoN/Central Blue Flame Beacon/Iron Gate Tower Southeast of Ratty Bug Statue"
+                    "@IoN/Cemetery Blue Flame Beacon",
+                    "@IoN/Central Blue Flame Beacon/Iron Gate Tower Southeast of Ratty Bug Statue"
                 ],
                 "sections": [
                     {
@@ -1190,9 +1192,9 @@
                     {
                         "name": "Mausoleum Bridge Middle Rooftop",
                         "access_rules": [
-                            "IoN/Mausoleum Roof, ^$dash_length|3, mask, charm_skull",
-                            "IoN/Mausoleum Roof, ^$pandora_jump, ^$dash_length|2, mask, charm_skull",
-                            "IoN/Mausoleum Roof, ^$iron_fist_dash_length|2, $uppercut_uses:1, mask, charm_skull"
+                            "@IoN/Mausoleum Roof, ^$dash_length|3, mask, charm_skull",
+                            "@IoN/Mausoleum Roof, ^$pandora_jump, ^$dash_length|2, mask, charm_skull",
+                            "@IoN/Mausoleum Roof, ^$iron_fist_dash_length|2, $uppercut_uses:1, mask, charm_skull"
                         ],
                         "sections": [
                             {
@@ -1210,8 +1212,23 @@
                 ]
             },
             {
+                "name": "Mausoleum Bridge South",
+                "access_rules": [
+                    "@DM/Entrance Hall",
+                    "@ToK/Mausoleum Bridge North, ^$dash_length|3",
+                    "@ToK/Mausoleum Bridge North, $pandora_jump, ^$dash_length|2",
+                    "@ToK/Mausoleum Bridge North, ^$iron_fist_dash_length|3",
+                    "@ToK/Mausoleum Bridge North, ^$iron_fist_dash_length|2, $uppercut_uses:1"
+                ],
+                "sections": []
+            },
+            {
                 "name": "Northeast Ledge Above Cemetery",
-                "access_rules": ["@DM/Entrance Hall"],
+                "access_rules": [
+                    "@IoN/Mausoleum Bridge South, ^$dash_length|1",
+                    "@IoN/Mausoleum Bridge South, ^$pandora_jump",
+                    "@IoN/Mausoleum Bridge South, [alt_logic], $iron_fist_uses:1"
+                ],
                 "sections": [
                     {
                         "name": "Egg Pedestal"
@@ -1224,6 +1241,15 @@
                         "y": 296
                     }
                 ]
+            },
+            {
+                "name": "Cemetery Tower Dropdown",
+                "access_rules": [
+                    "@IoN/Mausoleum Bridge South, ^$dash_length|2",
+                    "@IoN/Mausoleum Bridge South, ^$iron_fist_dash_length|2",
+                    "@IoN/Northeast Ledge Above Cemetery, [alt_logic], $uppercut_uses:1"
+                ],
+                "sections": []
             },
             {
                 "name": "Mechanical House Archipelago Upper",
@@ -1318,21 +1344,6 @@
                 ],
                 "children": [
                     {
-                        "name": "Archipelago Second Isle Center Drop",
-                        "sections": [
-                            {
-                                "name": "Egg Pedestal"
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "IoN Mechanical House Archipelago",
-                                "x": 251,
-                                "y": 394
-                            }
-                        ]
-                    },
-                    {
                         "name": "Inside Mechanical House",
                         "sections": [
                             {
@@ -1361,6 +1372,30 @@
                                 "y": 788
                             }
                         ]
+                    }
+                ]
+            },
+            {
+                "name": "Archipelago Second Isle Center Drop",
+                "access_rules": [
+                    "@IoN/Mechanical House Archipelago Lower",
+                    "@DM/Southwest Grand Stairwell, [alt_logic], $uppercut_uses:1"
+                ],
+                "sections": [
+                    {
+                        "name": "Egg Pedestal"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "IoN Mechanical House Archipelago",
+                        "x": 251,
+                        "y": 394
+                    },
+                    {
+                        "map": "DM Lower",
+                        "x": 28,
+                        "y": 704
                     }
                 ]
             },

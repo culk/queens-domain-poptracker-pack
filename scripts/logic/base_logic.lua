@@ -3,7 +3,7 @@ DAMAGING_WEAPONS = {
 }
 
 THROWING_WEAPONS = {
-    "knife_belt",
+    "weapon_dagger",
 }
 
 BOOKS = {
@@ -72,8 +72,7 @@ function has_azure_flame_ranged()
 end
 
 function has_acid_dagger()
-    -- TODO: track dagger item
-    return ALL("acid_vial")
+    return ALL("weapon_dagger", "acid_vial")
 end
 
 function has_library_books()
