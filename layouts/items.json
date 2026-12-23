@@ -38,6 +38,15 @@
 					"type": "layout",
 					"key": "books_horizontal"
 				}
+			},
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Shop",
+                "content": {
+					"type": "layout",
+					"key": "shop_horizontal"
+				}
 			}
         ]
     },
@@ -80,6 +89,15 @@
 					"type": "layout",
 					"key": "books_horizontal"
 				}
+			},
+            {
+                "type": "group",
+				"dock": "top",
+                "header": "Shop",
+                "content": {
+					"type": "layout",
+					"key": "shop_horizontal"
+				}
 			}
         ]
     },
@@ -90,10 +108,11 @@
 		"item_margin": "0,0",
 		"h_alignment": "left",
 		"rows": [
-			["wind_dash", "mushroom", "knife_belt", "weapon_torch", "mirror"],
+			["wind_dash", "mushroom", "weapon_dagger", "acid_vial", "weapon_flying_sword_3", "mirror"],
 			["weapon_cestus", "weapon_bdc", "weapon_pandora", "weapon_iron_fist", "energy_cell", "energy_cell_small"],
-			["mask", "lens_wodaso", "lens_puwema", "lens_sipeha", "lens_jigeki"],
-			["charm_food", "charm_egg", "charm_data", "charm_skull", "charm_chest", "charm_lizard"]
+			["weapon_torch", "weapon_power_cube", "weapon_okbujo_dagger", "weapon_okbujo_sword"],
+			["mask", "lens_wodaso", "lens_puwema", "lens_jigeki", "lens_sipeha"],
+			["charm_meal", "charm_egg", "charm_data", "charm_skull", "charm_chest", "charm_lizard"]
 		]
 	},
 	"collectibles_horizontal": {
@@ -104,7 +123,7 @@
 		"h_alignment": "left",
 		"rows": [
 			["meal_ticket", "egg", "data", "skull", "raider_necklace", "memento"],
-			["royal_guard_jewelry", "tiara"]
+			["royal_guard_jewelry", "tiara", "okbujos_orb", "sword_remains"]
 		]
 	},
 	"keys_horizontal": {
@@ -114,9 +133,10 @@
 		"item_margin": "0,0",
 		"h_alignment": "left",
 		"rows": [
-			["key_shrine", "key_trident", "key_light_triangle", "key_archives"],
-			["key_knights", "key_merchant_chest", "key_raiders"],
-			["seal_orange", "seal_blue", "seal_green"]
+			["key_shrine", "key_trident", "key_light_triangle", "key_archives", "key_prison_1", "key_prison_2"],
+			["key_knights", "key_merchant_door", "key_merchant_chest", "key_raiders", "key_josami", "key_dark_triangle"],
+			["seal_orange", "seal_blue", "seal_green", "key_treasure_red", "key_treasure_green", "key_treasure_blue"],
+			["seal_cup", "seal_wand", "seal_sword", "seal_pentacle", "key_jigeki"]
 		]
 	},
 	"books_horizontal": {
@@ -129,6 +149,17 @@
 			["book_great_work", "book_dragons", "book_dams_and_weirs", "book_fairy_tales", "book_old_ones", "book_koko"],
 			["book_puwema", "book_wodaso", "book_jigeki", "book_sipeha"],
 			["book_ratty_bug", "book_epha", "book_bone_machines", "book_serve_humans"]
+		]
+	},
+	"shop_horizontal": {
+		"type": "itemgrid",
+		"item_height": 40,
+		"item_width": 40,
+		"item_margin": "0,0",
+		"h_alignment": "left",
+		"rows": [
+			["duck_stone", "duck_silver", "duck_gold", "duck_mechanical", "duck_ancient"],
+			["weapon_jar_hammer", "weapon_trident"]
 		]
 	}
 }

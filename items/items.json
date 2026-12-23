@@ -128,9 +128,9 @@
     {
         "name": "Meal Charm",
         "type": "toggle",
-        "img": "images/items/charm_food.png",
+        "img": "images/items/charm_meal.png",
         "initial_active_state": false,
-        "codes": "charm_food"
+        "codes": "charm_meal"
     },
     {
         "name": "Star Charm",
@@ -151,7 +151,7 @@
         "type": "consumable",
         "img": "images/items/data.png",
         "max_quantity": 10,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "data"
     },
@@ -195,7 +195,7 @@
         "type": "consumable",
         "img": "images/items/egg.png",
         "max_quantity": 50,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "egg"
     },
@@ -204,7 +204,7 @@
         "type": "consumable",
         "img": "images/items/energy_cell.png",
         "max_quantity": 1,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "energy_cell"
     },
@@ -213,7 +213,7 @@
         "type": "consumable",
         "img": "images/items/energy_cell_small.png",
         "max_quantity": 6,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "energy_cell_small"
     },
@@ -229,7 +229,7 @@
         "type": "consumable",
         "img": "images/items/key_dark_triangle.png",
         "max_quantity": 4,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "key_dark_triangle"
     },
@@ -238,9 +238,16 @@
         "type": "consumable",
         "img": "images/items/key_jigeki.png",
         "max_quantity": 3,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "key_jigeki"
+    },
+    {
+        "name": "Blood Angel Josami Key",
+        "type": "toggle",
+        "img": "images/items/key_josami.png",
+        "initial_active_state": false,
+        "codes": "key_josami"
     },
     {
         "name": "Knights Expedition Chest Key",
@@ -254,7 +261,7 @@
         "type": "consumable",
         "img": "images/items/key_light_triangle.png",
         "max_quantity": 4,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "key_light_triangle"
     },
@@ -326,7 +333,7 @@
         "type": "consumable",
         "img": "images/items/key_trident.png",
         "max_quantity": 5,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "key_trident"
     },
@@ -377,7 +384,7 @@
         "type": "consumable",
         "img": "images/items/meal_ticket.png",
         "max_quantity": 60,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "meal_ticket"
     },
@@ -386,7 +393,7 @@
         "type": "consumable",
         "img": "images/items/memento.png",
         "max_quantity": 8,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "memento"
     },
@@ -409,7 +416,7 @@
         "type": "consumable",
         "img": "images/items/okbujos_orb.png",
         "max_quantity": 3,
-        "overlay_font_size": 20,
+        "overlay_font_size": 16,
         "overlay_background": "#000000",
         "codes": "okbujos_orb"
     },
@@ -425,7 +432,7 @@
         "type": "consumable",
         "img": "images/items/royal_guard_jewelry.png",
         "max_quantity": 3,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "royal_guard_jewelry"
     },
@@ -434,7 +441,7 @@
         "type": "consumable",
         "img": "images/items/raider_necklace.png",
         "max_quantity": 4,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "raider_necklace"
     },
@@ -492,7 +499,7 @@
         "type": "consumable",
         "img": "images/items/skull.png",
         "max_quantity": 69,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "skull"
     },
@@ -522,7 +529,7 @@
         "type": "consumable",
         "img": "images/items/tiara.png",
         "max_quantity": 4,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "tiara"
     },
@@ -560,6 +567,13 @@
         "img": "images/items/weapon_flying_sword_1.png",
         "initial_active_state": false,
         "codes": "weapon_flying_sword_1"
+    },
+    {
+        "name": "True Holy Sword Akunra",
+        "type": "toggle",
+        "img": "images/items/weapon_flying_sword_3.png",
+        "initial_active_state": false,
+        "codes": "weapon_flying_sword_3"
     },
     {
         "name": "Iron Fist",
@@ -622,7 +636,7 @@
         "type": "consumable",
         "img": "images/items/wind_dash.png",
         "max_quantity": 10,
-        "overlay_font_size": 20,
+        "overlay_font_size": 18,
         "overlay_background": "#000000",
         "codes": "wind_dash"
     }
